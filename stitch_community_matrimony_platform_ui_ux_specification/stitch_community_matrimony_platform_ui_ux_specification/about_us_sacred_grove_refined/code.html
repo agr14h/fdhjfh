@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - Eternal Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#2f4d3e",
+                        "secondary": "#c97d3f",
+                        "tertiary": "#c06c47",
+                        "background": "#faf8f3",
+                        "surface": "#faf8f3",
+                        "surface-container-lowest": "#f5f0e6",
+                        "surface-container": "#f5f0e6",
+                        "surface-container-low": "#efe7db",
+                        "surface-container-highest": "#e8dfd2",
+                        "on-background": "#2a2725",
+                        "on-surface": "#2a2725",
+                        "on-surface-variant": "#57524e",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#416553",
+                        "on-primary-container": "#e8f3ec",
+                        "outline": "#9c948e",
+                        "outline-variant": "#dbd3cc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.5rem",
+                        "xl": "0.5rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sidebar_width": "280px",
+                        "md": "24px",
+                        "lg": "32px",
+                        "base": "4px",
+                        "xs": "8px",
+                        "navbar_height": "72px",
+                        "xl": "48px",
+                        "sm": "16px",
+                        "container_max_width": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .soft-glow {
+            box-shadow: 0 1px 3px 0 rgba(28, 25, 23, 0.05);
+        }
+        .soft-glow-hover:hover {
+            box-shadow: 0 4px 6px -1px rgba(28, 25, 23, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface-dim docked full-width top-0 border-b border-outline-variant dark:border-outline shadow-sm z-50 relative sticky">
+<div class="flex justify-between items-center h-[72px] px-8 w-full max-w-[1280px] mx-auto">
+<a class="font-display-lg text-display-lg text-primary dark:text-primary-fixed tracking-tight" href="/">Eternal Elegance</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200 px-3 py-2 rounded-lg" href="/">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200 px-3 py-2 rounded-lg" href="/browse">Browse</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200 px-3 py-2 rounded-lg" href="/membership">Membership</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200 px-3 py-2 rounded-lg" href="/stories">Stories</a>
+<a class="text-secondary dark:text-primary-fixed border-b-2 border-secondary dark:border-primary-fixed pb-1 font-semibold font-label-md text-label-md" href="/about">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200 px-3 py-2 rounded-lg" href="/contact">Contact</a>
+</div>
+<div class="hidden md:flex items-center gap-4">
+<a class="font-label-md text-label-md text-secondary hover:bg-surface-container px-4 py-2 rounded-full transition-colors border border-secondary" href="/login">Login</a>
+<a class="font-label-md text-label-md bg-secondary text-on-primary hover:bg-primary-container hover:text-on-primary-container px-4 py-2 rounded-full transition-colors" href="/register">Register</a>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Banner -->
+<header class="relative w-full h-[500px] flex items-center justify-center overflow-hidden bg-surface-container">
+<div class="absolute inset-0 z-0">
+<img alt="Hero background" class="w-full h-full object-cover opacity-80" data-alt="A warm, high-end editorial photograph of a joyful gathering of elegantly dressed individuals in a sophisticated, sunlit venue. The scene captures candid moments of connection and trust, emphasizing lifelong partnerships and community. The lighting is soft and natural, enhancing a modern, prestigious atmosphere. The color palette features deep maroon accents amidst warm, pristine stone and white tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCdlwcZke1nM-OJGKbXzVT8RDun2ioYBIWiksmEJjACGZWCnLUHsCXwgOXSGqNj3hwPtbVspitoxeYSM8qNaWZN_NY32ANq3d-t8nwuuzRzuw4HCxIRPL3uCTKan7yT1uPNljXDG1DOVaUNEwzABej2aW5S1wKjeTp4TkIvjkRmhBfgPGlL7ZdQCPX2HlExPU7MRdQrwEGkkT7yVjHfItZDnAm1lgZG0nKZ27Fb2r33MZ0D-9A69_H-3no8s5vE_ZslBcGp1kOxpQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-3xl mx-auto mt-20">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Our Legacy of Love</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                For over two decades, Eternal Elegance has been dedicated to fostering meaningful, lifelong connections. We believe in the profound beauty of shared journeys and the enduring strength of committed partnerships.
+            </p>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-[1280px] mx-auto px-4 md:px-lg py-xl">
+<!-- Bento Grid Layout for Sections -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+<!-- Mission Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md soft-glow soft-glow-hover transition-shadow duration-300 flex flex-col items-start md:col-span-2 lg:col-span-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center mb-6 text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Our Mission</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    To curate an environment of trust, authenticity, and refined grace where individuals seeking serious, lifelong commitments can find their perfect match. We blend time-honored traditions with modern sensibilities to create a truly bespoke matchmaking experience.
+                </p>
+</section>
+<!-- History Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md soft-glow soft-glow-hover transition-shadow duration-300 flex flex-col items-start lg:col-span-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center mb-6 text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Organization History</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Founded in 1998 by visionaries who recognized the need for a dignified approach to matrimony, Eternal Elegance began as an exclusive boutique service. Today, we have grown into a premier destination, celebrating countless successful unions built on shared values.
+                </p>
+</section>
+<!-- Trust Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md soft-glow soft-glow-hover transition-shadow duration-300 flex flex-col items-start lg:col-span-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center mb-6 text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Trust &amp; Security</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Your privacy and security are our paramount concerns. Every member profile undergoes a rigorous verification process. We maintain strict confidentiality protocols to ensure your journey is safe, discreet, and focused entirely on genuine connections.
+                </p>
+</section>
+<!-- Values Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md soft-glow soft-glow-hover transition-shadow duration-300 flex flex-col items-start md:col-span-2 lg:col-span-1">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center mb-6 text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">diversity_1</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Community Values</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                    Our community is built upon pillars of mutual respect, shared cultural heritage, and a profound commitment to family.
+                </p>
+<ul class="space-y-2 mt-auto w-full">
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Integrity &amp; Honesty
+                    </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Respect for Tradition
+                    </li>
+<li class="flex items-center gap-2 font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span> Modern Compatibility
+                    </li>
+</ul>
+</section>
+</div>
+<!-- Call to Action Section -->
+<section class="mt-24 mb-12 max-w-3xl mx-auto text-center bg-surface-container p-xl rounded-2xl border border-outline-variant soft-glow relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-primary via-secondary to-primary opacity-50"></div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Begin Your Journey Today</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl mx-auto">
+                Step into a world of curated introductions and meaningful possibilities. Become part of a legacy dedicated to enduring love.
+            </p>
+<a class="inline-flex items-center justify-center bg-secondary text-on-primary font-label-md text-label-md px-8 py-4 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-all shadow-md hover:shadow-lg gap-2" href="/membership">
+                Join Our Community
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline relative bottom-0 w-full mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-8 py-12 max-w-[1280px] mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<span class="font-display-lg text-headline-md text-primary dark:text-primary-fixed">Eternal Elegance</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Curating lifelong partnerships with grace and tradition.</p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-8 justify-end items-center h-full">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:opacity-80 transition-opacity focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1" href="/privacy">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:opacity-80 transition-opacity focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1" href="/terms">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:opacity-80 transition-opacity focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1" href="/faq">FAQ</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm hover:opacity-80 transition-opacity focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded px-2 py-1" href="/support">Support</a>
+</div>
+<div class="col-span-1 md:col-span-4 mt-8 pt-8 border-t border-outline-variant/50 text-center">
+<p class="font-body-md text-label-sm text-on-surface-variant">© 2024 Eternal Elegance Matrimony. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>

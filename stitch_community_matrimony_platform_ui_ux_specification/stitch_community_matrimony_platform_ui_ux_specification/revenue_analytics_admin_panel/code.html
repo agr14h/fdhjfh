@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Revenue Analytics - Admin Panel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#ffb781",
+                    "on-primary-fixed-variant": "#2f4d3e",
+                    "surface-bright": "#fff8f4",
+                    "primary": "#183628",
+                    "primary-container": "#2f4d3e",
+                    "outline": "#727973",
+                    "on-secondary-container": "#763b00",
+                    "on-primary-container": "#9cbdaa",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#ffdcc4",
+                    "secondary-container": "#fda866",
+                    "on-tertiary-container": "#fd9d74",
+                    "tertiary": "#591d00",
+                    "surface-variant": "#eae1d9",
+                    "on-tertiary-fixed": "#360f00",
+                    "surface": "#fff8f4",
+                    "on-tertiary-fixed-variant": "#763312",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#ffdbcd",
+                    "outline-variant": "#c1c8c2",
+                    "primary-fixed-dim": "#adcebb",
+                    "on-surface-variant": "#424844",
+                    "on-background": "#1f1b16",
+                    "surface-container-highest": "#eae1d9",
+                    "on-primary-fixed": "#022114",
+                    "background": "#fff8f4",
+                    "on-secondary-fixed": "#2f1400",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb597",
+                    "tertiary-container": "#763312",
+                    "on-surface": "#1f1b16",
+                    "inverse-on-surface": "#f9efe7",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#c8ebd6",
+                    "on-secondary-fixed-variant": "#703800",
+                    "surface-container-high": "#f0e6df",
+                    "secondary": "#8e4e12",
+                    "surface-dim": "#e2d8d1",
+                    "surface-tint": "#466555",
+                    "surface-container-low": "#fcf2ea",
+                    "inverse-primary": "#adcebb",
+                    "surface-container": "#f6ece5",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#34302b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "container-max": "1280px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "label-md": ["Inter"],
+                    "display": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-lg": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-sm": ["10px", {"lineHeight": "1", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "1", "fontWeight": "500"}],
+                    "display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom Charts Styles */
+        .chart-container {
+            position: relative;
+            height: 300px;
+            width: 100%;
+            background: linear-gradient(180deg, transparent 0%, transparent 95%, rgba(193, 200, 194, 0.2) 95%, rgba(193, 200, 194, 0.2) 100%);
+            background-size: 100% 40px;
+        }
+        
+        .line-chart-svg {
+            width: 100%;
+            height: 100%;
+            overflow: visible;
+        }
+        
+        .chart-line-revenue {
+            fill: none;
+            stroke: #c97d3f; /* Aged Copper */
+            stroke-width: 3;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            filter: drop-shadow(0 4px 6px rgba(201, 125, 63, 0.3));
+        }
+        
+        .chart-area-revenue {
+            fill: url(#revenueGradient);
+            opacity: 0.2;
+        }
+        
+        .chart-line-growth {
+            fill: none;
+            stroke: #2f4d3e; /* Deep Banyan */
+            stroke-width: 3;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            filter: drop-shadow(0 4px 6px rgba(47, 77, 62, 0.3));
+        }
+        
+        .chart-area-growth {
+            fill: url(#growthGradient);
+            opacity: 0.15;
+        }
+        
+        .chart-point {
+            fill: #fff8f4;
+            stroke-width: 2;
+            transition: all 0.2s ease;
+        }
+        
+        .chart-point:hover {
+            r: 6;
+            cursor: pointer;
+        }
+        
+        .revenue-point { stroke: #c97d3f; }
+        .growth-point { stroke: #2f4d3e; }
+        
+        .axis-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 10px;
+            fill: #727973;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex">
+<!-- Admin SideNavBar -->
+<nav class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container font-body-sm text-body-sm docked left-0 h-full w-72 shadow-xl flex flex-col fixed inset-y-0 left-0 z-40 border-r border-outline/20">
+<!-- Header -->
+<div class="p-6 flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary-fixed-dim/30">
+<img alt="Admin Avatar" class="w-full h-full object-cover" data-alt="A professional headshot of an executive in a crisp white shirt and dark tailored suit. The lighting is soft and natural, suggesting a high-end corporate environment. The mood is confident and authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyANxXRWEzel4G_P2KtYpCWr0EOIAchvxvqH-Ziw8Jn0_GE20cdWYAFL0VJ2IhhDNh21bflUPzPxuJb-KEVUvOgZ5CDbaMS-H9cONaI1v8koXLkmNbKyl_ACEJZ9Jy_nsn34claRYEf-UzRZ3w2lTj6byRrax6Vk5kROFi0wv-Jdz3IJZ7Z0_Lh2Z_BSFeUJ_QbSDcmbxeJGP3yMnh_Cg8NhVtFMwDTxxu72LaFQd1bYItSrR9Ir1dlNp_7Hc2jsYmbXF-WP_IiWE"/>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary-fixed m-0">Admin Panel</h2>
+<p class="text-on-primary/60 text-label-sm m-0">Eternal Control</p>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="flex-1 overflow-y-auto space-y-2 px-2">
+<a class="flex items-center gap-3 bg-secondary-container text-on-secondary-container font-bold rounded-lg mx-3 px-4 py-3 scale-95 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined icon-fill">admin_panel_settings</span>
+                Admin Overview
+            </a>
+<a class="flex items-center gap-3 text-primary-fixed-dim/60 hover:text-primary-fixed mx-3 px-4 py-3 transition-all hover:bg-white/5 rounded-lg scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+                Verification Queue
+            </a>
+<a class="flex items-center gap-3 text-primary-fixed-dim/60 hover:text-primary-fixed mx-3 px-4 py-3 transition-all hover:bg-white/5 rounded-lg scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined">military_tech</span>
+                User Tiers
+            </a>
+<a class="flex items-center gap-3 text-primary-fixed-dim/60 hover:text-primary-fixed mx-3 px-4 py-3 transition-all hover:bg-white/5 rounded-lg scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+                System Logs
+            </a>
+</div>
+<!-- Bottom Actions (Optional/Derived) -->
+<div class="p-4 mt-auto border-t border-white/10">
+<a class="flex items-center gap-3 text-primary-fixed-dim/60 hover:text-primary-fixed px-4 py-2 transition-all hover:bg-white/5 rounded-lg" href="#">
+<span class="material-symbols-outlined">logout</span>
+                Secure Exit
+            </a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 ml-72 p-margin-desktop bg-surface min-h-screen">
+<!-- Header Section -->
+<header class="flex justify-between items-end mb-12">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-primary m-0 mb-2">Revenue Analytics</h1>
+<p class="font-body-md text-body-md text-on-surface-variant m-0">Performance overview for Eternal Elegance Matrimony.</p>
+</div>
+<div class="flex gap-4">
+<div class="bg-surface-container-highest rounded-lg px-4 py-2 border border-outline-variant flex items-center gap-2 text-on-surface-variant text-label-md">
+<span class="material-symbols-outlined" style="font-size: 18px;">calendar_month</span>
+                    Last 30 Days
+                    <span class="material-symbols-outlined" style="font-size: 18px;">arrow_drop_down</span>
+</div>
+<button class="bg-primary text-on-primary rounded-full px-6 py-2 font-label-md text-label-md hover:bg-primary-container transition-colors shadow-sm">
+                    Export Report
+                </button>
+</div>
+</header>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Summary Cards (Top Row) -->
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest rounded-[16px] p-6 shadow-[0_4px_20px_rgba(21,32,27,0.08)] border border-outline-variant/30 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<p class="font-label-lg text-label-lg text-on-surface-variant">Total Revenue</p>
+<div class="bg-primary/10 text-primary p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">payments</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">$124,500</h3>
+<p class="font-label-sm text-label-sm text-secondary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined" style="font-size: 14px;">trending_up</span>
+                        +12.5% from last month
+                    </p>
+</div>
+</div>
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest rounded-[16px] p-6 shadow-[0_4px_20px_rgba(21,32,27,0.08)] border border-outline-variant/30 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<p class="font-label-lg text-label-lg text-on-surface-variant">Active Memberships</p>
+<div class="bg-primary/10 text-primary p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">group</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">8,432</h3>
+<p class="font-label-sm text-label-sm text-secondary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined" style="font-size: 14px;">trending_up</span>
+                        +5.2% from last month
+                    </p>
+</div>
+</div>
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest rounded-[16px] p-6 shadow-[0_4px_20px_rgba(21,32,27,0.08)] border border-outline-variant/30 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<p class="font-label-lg text-label-lg text-on-surface-variant">Average Order Value</p>
+<div class="bg-secondary/10 text-secondary p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">$450</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined" style="font-size: 14px;">trending_flat</span>
+                        Steady
+                    </p>
+</div>
+</div>
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest rounded-[16px] p-6 shadow-[0_4px_20px_rgba(21,32,27,0.08)] border border-outline-variant/30 flex flex-col justify-between relative overflow-hidden">
+<div class="absolute inset-0 bg-tertiary/5 z-0"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-4">
+<p class="font-label-lg text-label-lg text-on-surface-variant">Churn Rate</p>
+<div class="bg-tertiary/10 text-tertiary p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">person_remove</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-tertiary">2.1%</h3>
+<p class="font-label-sm text-label-sm text-tertiary mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined" style="font-size: 14px;">warning</span>
+                            Needs attention
+                        </p>
+</div>
+</div>
+</div>
+<!-- Revenue Trends Chart (Large Span) -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-lowest rounded-[16px] p-8 shadow-[0_4px_30px_rgba(21,32,27,0.08)] border border-outline-variant/30">
+<div class="flex justify-between items-center mb-8">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary m-0">Revenue Trends</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant m-0 mt-1">Monthly recurring vs one-time upgrades.</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-[#c97d3f]"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Recurring</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-outline-variant"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">One-time</span>
+</div>
+</div>
+</div>
+<div class="chart-container">
+<svg class="line-chart-svg" preserveaspectratio="none" viewbox="0 0 800 300">
+<defs>
+<lineargradient id="revenueGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#c97d3f" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#c97d3f" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<!-- Grid Lines (Y-Axis proxy) -->
+<line opacity="0.3" stroke="#c1c8c2" stroke-dasharray="4" x1="40" x2="780" y1="50" y2="50"></line>
+<line opacity="0.3" stroke="#c1c8c2" stroke-dasharray="4" x1="40" x2="780" y1="150" y2="150"></line>
+<line opacity="0.3" stroke="#c1c8c2" stroke-dasharray="4" x1="40" x2="780" y1="250" y2="250"></line>
+<!-- Y Axis Labels -->
+<text class="axis-label" x="10" y="55">150k</text>
+<text class="axis-label" x="10" y="155">100k</text>
+<text class="axis-label" x="15" y="255">50k</text>
+<!-- X Axis Labels -->
+<text class="axis-label" x="80" y="280">Jan</text>
+<text class="axis-label" x="200" y="280">Feb</text>
+<text class="axis-label" x="320" y="280">Mar</text>
+<text class="axis-label" x="440" y="280">Apr</text>
+<text class="axis-label" x="560" y="280">May</text>
+<text class="axis-label" x="680" y="280">Jun</text>
+<!-- Revenue Line & Area -->
+<path class="chart-area-revenue" d="M 80 200 L 200 180 L 320 120 L 440 140 L 560 80 L 680 40 L 680 250 L 80 250 Z"></path>
+<path class="chart-line-revenue" d="M 80 200 L 200 180 L 320 120 L 440 140 L 560 80 L 680 40"></path>
+<!-- Secondary (Faded) Line -->
+<path class="chart-line-revenue" d="M 80 230 L 200 240 L 320 220 L 440 210 L 560 200 L 680 180" style="stroke: #c1c8c2; opacity: 0.5;"></path>
+<!-- Data Points -->
+<circle class="chart-point revenue-point" cx="80" cy="200" r="4"></circle>
+<circle class="chart-point revenue-point" cx="200" cy="180" r="4"></circle>
+<circle class="chart-point revenue-point" cx="320" cy="120" r="4"></circle>
+<circle class="chart-point revenue-point" cx="440" cy="140" r="4"></circle>
+<circle class="chart-point revenue-point" cx="560" cy="80" r="4"></circle>
+<circle class="chart-point revenue-point" cx="680" cy="40" r="4"></circle>
+</svg>
+</div>
+</div>
+<!-- Membership Growth (Side Panel) -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest rounded-[16px] p-8 shadow-[0_4px_30px_rgba(21,32,27,0.08)] border border-outline-variant/30 flex flex-col">
+<div class="mb-6">
+<h2 class="font-headline-sm text-headline-sm text-primary m-0">Membership Growth</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant m-0 mt-1">New user acquisitions.</p>
+</div>
+<div class="flex-1 chart-container" style="height: 200px;">
+<svg class="line-chart-svg" preserveaspectratio="none" viewbox="0 0 300 200">
+<defs>
+<lineargradient id="growthGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#2f4d3e" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#2f4d3e" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path class="chart-area-growth" d="M 20 150 L 80 140 L 140 100 L 200 110 L 260 50 L 260 180 L 20 180 Z"></path>
+<path class="chart-line-growth" d="M 20 150 L 80 140 L 140 100 L 200 110 L 260 50"></path>
+<circle class="chart-point growth-point" cx="20" cy="150" r="3"></circle>
+<circle class="chart-point growth-point" cx="80" cy="140" r="3"></circle>
+<circle class="chart-point growth-point" cx="140" cy="100" r="3"></circle>
+<circle class="chart-point growth-point" cx="200" cy="110" r="3"></circle>
+<circle class="chart-point growth-point" cx="260" cy="50" r="3"></circle>
+</svg>
+</div>
+<div class="mt-6 pt-6 border-t border-outline-variant/30">
+<div class="flex justify-between items-center mb-3">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Premium Tier</span>
+<span class="font-label-md text-label-md text-primary font-bold">65%</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 mb-4">
+<div class="bg-primary h-2 rounded-full" style="width: 65%"></div>
+</div>
+<div class="flex justify-between items-center mb-3">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Standard Tier</span>
+<span class="font-label-md text-label-md text-secondary font-bold">35%</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2">
+<div class="bg-secondary h-2 rounded-full" style="width: 35%"></div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

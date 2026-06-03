@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Messages - Member Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb781",
+                        "on-primary-fixed-variant": "#2f4d3e",
+                        "surface-bright": "#fff8f4",
+                        "primary": "#183628",
+                        "primary-container": "#2f4d3e",
+                        "outline": "#727973",
+                        "on-secondary-container": "#763b00",
+                        "on-primary-container": "#9cbdaa",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#ffdcc4",
+                        "secondary-container": "#fda866",
+                        "on-tertiary-container": "#fd9d74",
+                        "tertiary": "#591d00",
+                        "surface-variant": "#eae1d9",
+                        "on-tertiary-fixed": "#360f00",
+                        "surface": "#fff8f4",
+                        "on-tertiary-fixed-variant": "#763312",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#ffdbcd",
+                        "outline-variant": "#c1c8c2",
+                        "primary-fixed-dim": "#adcebb",
+                        "on-surface-variant": "#424844",
+                        "on-background": "#1f1b16",
+                        "surface-container-highest": "#eae1d9",
+                        "on-primary-fixed": "#022114",
+                        "background": "#fff8f4",
+                        "on-secondary-fixed": "#2f1400",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb597",
+                        "tertiary-container": "#763312",
+                        "on-surface": "#1f1b16",
+                        "inverse-on-surface": "#f9efe7",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#c8ebd6",
+                        "on-secondary-fixed-variant": "#703800",
+                        "surface-container-high": "#f0e6df",
+                        "secondary": "#8e4e12",
+                        "surface-dim": "#e2d8d1",
+                        "surface-tint": "#466555",
+                        "surface-container-low": "#fcf2ea",
+                        "inverse-primary": "#adcebb",
+                        "surface-container": "#f6ece5",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#34302b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-sm": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "label-md": ["Inter"],
+                        "display": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-sm": ["10px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: theme('colors.outline-variant');
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex overflow-hidden">
+<!-- SideNavBar (Suppressed for deep engagement canvas, but kept as structural placeholder if needed, typically full screen chat takes over) -->
+<!-- Applying "Task-Focused: Any sub-page featuring a 'Close' or 'Back' action that implies a temporary departure from the main navigation flow." -> Suppressing main nav for focused chat. -->
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col h-screen overflow-hidden bg-surface">
+<!-- Header area for the Chat Interface -->
+<header class="bg-surface-container-lowest border-b border-outline-variant/30 px-gutter py-4 flex items-center justify-between shrink-0 h-20 shadow-sm shadow-primary/5">
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors md:hidden">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-primary">Messages</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Member Portal</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">more_vert</span>
+</button>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<!-- Sidebar: Active Conversations List -->
+<aside class="w-full md:w-[350px] lg:w-[400px] border-r border-outline-variant/30 flex flex-col bg-surface-container-lowest shrink-0 custom-scrollbar overflow-y-auto hidden md:flex">
+<div class="p-4 border-b border-outline-variant/20 sticky top-0 bg-surface-container-lowest z-10">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant/60" style="font-variation-settings: 'FILL' 0;">search</span>
+<input class="w-full bg-surface-container-high border-none rounded-lg py-3 pl-10 pr-4 font-body-sm text-body-sm text-on-surface focus:ring-1 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="Search conversations..." type="text"/>
+</div>
+</div>
+<div class="flex-1 p-2 space-y-1">
+<!-- Conversation Item: Active -->
+<a class="flex items-center gap-4 p-3 rounded-xl bg-surface-container-high cursor-pointer transition-colors relative group" href="#">
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-8 bg-secondary rounded-r-full"></div>
+<div class="relative w-12 h-12 rounded-full overflow-hidden shrink-0 shadow-sm shadow-primary/10">
+<img alt="Profile of Eleanor" class="w-full h-full object-cover" data-alt="A portrait of a sophisticated woman with dark hair, soft natural lighting, elegant minimalist aesthetic, organic premium brand style, warm earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0Ygl7a1kmFQ_8l5iXdO9hPiDY1oC7Jmq_Ohu3N5OuEvUwu09XGEjiJ307hYJVX6MwZnEYz2sznJK_eGJWZgW9cJu1AwkFD48BUQPrW7I5MpkoGLklJKn4zIMgW61oCvNH8B3FkIH2jYWqqB-Im52ZF_Tx1_fDfvFKJrMU1iCyaa7efvb5DNBnLPi4jc_RwKy181iCVggVH64pwESwGQpuCG3CXbpQiEMDl8gVYDWlghnzxBUrwsfFdxyCmXtjWvIhHklXFusxTDY"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-[#c06c47] border-2 border-surface-container-high rounded-full"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-label-lg text-label-lg text-on-surface truncate">Eleanor Vance</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant/70 shrink-0">10:42 AM</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">I completely agree, the botanical garden sounds lovely for our first meeting.</p>
+</div>
+</a>
+<!-- Conversation Item: Unread -->
+<a class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low cursor-pointer transition-colors group" href="#">
+<div class="relative w-12 h-12 rounded-full overflow-hidden shrink-0 shadow-sm shadow-primary/10">
+<img alt="Profile of Julian" class="w-full h-full object-cover" data-alt="A portrait of a distinguished man with a short beard, warm ambient lighting, wearing a textured linen shirt, premium lifestyle brand aesthetic, deep forest green background hues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu_uHPmfrEEa6cGM3-Q6Uf68EztNuuzMiODfPkyQLTpWyGtBR5BO0ptZIlmF0NPfbmTa3dO7A_CfNZ_VQLKJWWwVB0d3FtC7ACyoDfn7a7rtt4N6_cuWHuBJro9cunvii9v1PaJfZ2zyCQrv_fJ08DlGceCjLz0nLC4oK4ml2yFFrESu94T_j4mjORK-55ki12kRa0hpquR_mDFtD3xnY-Pe-nB8VirE6wWHYWIJ_zM5Mwz1YJkXQjmY6Z52lkehX6blPXoEclE9Q"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Julian Blackwood</h3>
+<span class="font-label-sm text-label-sm text-secondary shrink-0 font-semibold">Yesterday</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface font-medium truncate">Have you read the latest article on sustainable architecture?</p>
+</div>
+<div class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0"></div>
+</a>
+<!-- Conversation Item: Read -->
+<a class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low cursor-pointer transition-colors group" href="#">
+<div class="relative w-12 h-12 rounded-full overflow-hidden shrink-0 shadow-sm shadow-primary/10 opacity-80 group-hover:opacity-100 transition-opacity">
+<img alt="Profile of Clara" class="w-full h-full object-cover" data-alt="A portrait of an elegant woman with a serene expression, soft morning light, architectural background, premium boutique style, muted earthy color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI-AAQ9_sIhKQ-xotNPfQt3smL7QUctlhUp7XYPflhJbI77qQhrrQungMkNQM5Bl2RWRNBoYYmM_kge7m6qdOhaRd0BzDB04ddj3zcrKll5mmzMPICYHJbQtHU5bUsZsPu3zit6KLyNkS9Uq9v5NYIsg2mMf6UyAkKepKjR_nL95YcdjP8nBQCN20YWIU9_xP4A1naKk-PJVbPc88J3qfPZE2b-CNkVPjSEjRTIp7cO4PQ8AzfSgyNGkhR0BQu_RHJYpDaj3wlYNw"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant truncate">Clara Montgomery</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant/60 shrink-0">Mon</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant/80 truncate">Thank you for the recommendation.</p>
+</div>
+</a>
+</div>
+</aside>
+<!-- Chat Window -->
+<section class="flex-1 flex flex-col bg-surface relative">
+<!-- Chat Header -->
+<div class="px-gutter py-4 border-b border-outline-variant/20 flex items-center justify-between bg-surface/90 backdrop-blur-sm sticky top-0 z-20 shadow-sm shadow-primary/5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden shadow-sm shadow-primary/10">
+<img alt="Profile of Eleanor" class="w-full h-full object-cover" data-alt="A portrait of a sophisticated woman with dark hair, soft natural lighting, elegant minimalist aesthetic, organic premium brand style, warm earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLACo6JTHMlwiZRW6IzywDjxegkxWkigQyGj2V-v5w6jRJAjbRcqJH-JdzGadqScV2gVVefO1HWHMoWkgSAE-fqCGdPCcNRRylmlX_2KiHrPQ_IUZjaa51kXoRNx7mvpQNngZ8Aj4igfFvyxIxRg7-7BXCiqderGs8k6_02QlgM1MqZwSP4W7iMWLZyhBMV40oqoh-_8lZCXo5bt5IalPTicFDsgNYg65cNGdOCDJPA_b8gsZtrLYUYBhTx83GEtxfPNEU5TNZDxM"/>
+</div>
+<div>
+<h2 class="font-label-lg text-label-lg text-on-surface">Eleanor Vance</h2>
+<p class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#c06c47]"></span>
+                                Active now
+                            </p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">call</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">videocam</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-container-high">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">info</span>
+</button>
+</div>
+</div>
+<!-- Messages Canvas -->
+<div class="flex-1 overflow-y-auto p-gutter custom-scrollbar flex flex-col gap-6">
+<!-- Date Separator -->
+<div class="flex justify-center my-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60 bg-surface-container-low px-4 py-1 rounded-full border border-outline-variant/20">Today</span>
+</div>
+<!-- Incoming Message Group -->
+<div class="flex gap-4 max-w-[85%] md:max-w-[75%]">
+<div class="w-8 h-8 rounded-full overflow-hidden shrink-0 shadow-sm mt-auto mb-1">
+<img alt="Profile of Eleanor" class="w-full h-full object-cover" data-alt="A portrait of a sophisticated woman with dark hair, soft natural lighting, elegant minimalist aesthetic, organic premium brand style, warm earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbgfi6vLaoqE6TOGlZ031YhHZBr5IEcGFlBuluXtG8rEb_UD8YrFihQV2Ub55Dm6u3PMV0by6tJUOMxjJtUa9rtlusCf5-QB9sQHwHCF6gfU4uq6ikwCfMFkNkBlQ7ukS19SqArXIni2ep_zrRZ_sV1gwLrzOC69blLS-X0CSOAHjvBf-MbNMr5egAV2JQD2xut2o4kExzCURoQnXAgZewGbD9sPV_5LQ3daxhW0hOsNHjAMck-uHfJhzgPB8dnkTZlNB2OcWhw_I"/>
+</div>
+<div class="flex flex-col gap-1 items-start">
+<div class="bg-surface-container-high text-on-surface font-body-md text-body-md px-5 py-3 rounded-2xl rounded-bl-sm shadow-sm shadow-[#15201b]/5 border border-outline-variant/10">
+<p>Good morning! I was reviewing the portfolio you sent over.</p>
+</div>
+<div class="bg-surface-container-high text-on-surface font-body-md text-body-md px-5 py-3 rounded-2xl rounded-bl-sm shadow-sm shadow-[#15201b]/5 border border-outline-variant/10">
+<p>The use of natural light in that gallery space is truly inspiring. I completely agree, the botanical garden sounds lovely for our first meeting. Would 2 PM work for you?</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant/50 ml-1 mt-1">10:42 AM</span>
+</div>
+</div>
+<!-- Outgoing Message Group -->
+<div class="flex gap-4 max-w-[85%] md:max-w-[75%] self-end flex-row-reverse">
+<div class="flex flex-col gap-1 items-end">
+<div class="bg-primary text-on-primary font-body-md text-body-md px-5 py-3 rounded-2xl rounded-br-sm shadow-sm shadow-[#15201b]/10">
+<p>I'm glad you liked it. It's one of my favorite projects.</p>
+</div>
+<div class="bg-primary text-on-primary font-body-md text-body-md px-5 py-3 rounded-2xl rounded-br-sm shadow-sm shadow-[#15201b]/10">
+<p>2 PM at the botanical garden is perfect. Let's meet by the conservatory entrance. I'm looking forward to it.</p>
+</div>
+<div class="flex items-center gap-1 mt-1 mr-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant/50">10:45 AM</span>
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 0;">done_all</span>
+</div>
+</div>
+</div>
+<!-- Typing Indicator -->
+<div class="flex gap-4 max-w-[85%] md:max-w-[75%] items-end mt-4">
+<div class="w-8 h-8 rounded-full overflow-hidden shrink-0 shadow-sm">
+<img alt="Profile of Eleanor" class="w-full h-full object-cover" data-alt="A portrait of a sophisticated woman with dark hair, soft natural lighting, elegant minimalist aesthetic, organic premium brand style, warm earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoq3FulWT6ajbz3924dkxQZAYcXL2FsFnd-YauP7iCTyHHeKiOWhWkKza-0-NnDMGUQUenWAhq0KsPNPVAFUQIuL1dVSXh9YJzrQ1G3HY2m17Rci4MRMQnSCXgwlSDBRWa9D5KEddz3SoAfaiM8TZ6DthelhgaMzqezLqnsapKpjU0mHlJJDI6Vpai1F-_oI1_EYdmjPmEIXb6tjfvAjRCE4yPAZNSg2OkimBdiKvJVePwgaJhP-fjxOMtU3jY4HScPu6MGQmlBJU"/>
+</div>
+<div class="bg-surface-container-high px-4 py-3 rounded-2xl rounded-bl-sm flex items-center gap-1 shadow-sm shadow-[#15201b]/5 border border-outline-variant/10">
+<span class="w-2 h-2 rounded-full bg-on-surface-variant/40 animate-bounce" style="animation-delay: 0ms;"></span>
+<span class="w-2 h-2 rounded-full bg-on-surface-variant/40 animate-bounce" style="animation-delay: 150ms;"></span>
+<span class="w-2 h-2 rounded-full bg-on-surface-variant/40 animate-bounce" style="animation-delay: 300ms;"></span>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="p-gutter border-t border-outline-variant/20 bg-surface">
+<div class="flex items-end gap-3 bg-surface-container-lowest border border-outline-variant/50 rounded-2xl p-2 shadow-sm shadow-[#15201b]/5 focus-within:border-secondary focus-within:ring-1 focus-within:ring-secondary transition-all">
+<button class="p-2 text-on-surface-variant hover:text-secondary transition-colors shrink-0 rounded-full hover:bg-surface-container-low mb-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">add_circle</span>
+</button>
+<textarea class="w-full bg-transparent border-none focus:ring-0 resize-none font-body-md text-body-md text-on-surface py-3 custom-scrollbar" placeholder="Type a message..." rows="1" style="max-height: 120px;"></textarea>
+<button class="p-3 bg-secondary text-on-primary rounded-xl hover:bg-secondary-container hover:text-on-secondary-container transition-colors shrink-0 shadow-md shadow-secondary/20 flex items-center justify-center group mb-0.5">
+<span class="material-symbols-outlined transform -rotate-45 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+<div class="mt-2 text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant/60">Press Enter to send, Shift+Enter for new line</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+</body></html>

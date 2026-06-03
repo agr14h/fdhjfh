@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Eternal Elegance - Member Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#34302b",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fff8f4",
+                    "primary-fixed-dim": "#adcebb",
+                    "secondary": "#8e4e12",
+                    "on-background": "#1f1b16",
+                    "primary": "#183628",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#eae1d9",
+                    "on-surface-variant": "#424844",
+                    "on-tertiary-fixed-variant": "#763312",
+                    "primary-fixed": "#c8ebd6",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#fcf2ea",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#022114",
+                    "inverse-on-surface": "#f9efe7",
+                    "on-surface": "#1f1b16",
+                    "secondary-container": "#fda866",
+                    "surface-dim": "#e2d8d1",
+                    "on-tertiary-container": "#fd9d74",
+                    "surface-container-highest": "#eae1d9",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#2f4d3e",
+                    "tertiary-fixed-dim": "#ffb597",
+                    "tertiary-container": "#763312",
+                    "on-tertiary-fixed": "#360f00",
+                    "background": "#fff8f4",
+                    "tertiary": "#591d00",
+                    "on-secondary-fixed": "#2f1400",
+                    "on-secondary-fixed-variant": "#703800",
+                    "outline-variant": "#c1c8c2",
+                    "on-secondary-container": "#763b00",
+                    "secondary-fixed-dim": "#ffb781",
+                    "outline": "#727973",
+                    "surface-container": "#f6ece5",
+                    "on-tertiary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface": "#fff8f4",
+                    "surface-tint": "#466555",
+                    "primary-container": "#2f4d3e",
+                    "tertiary-fixed": "#ffdbcd",
+                    "surface-container-high": "#f0e6df",
+                    "secondary-fixed": "#ffdcc4",
+                    "inverse-primary": "#adcebb",
+                    "on-primary-container": "#9cbdaa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "label-md": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-sm": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "display": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-md": ["12px", {"lineHeight": "1", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["10px", {"lineHeight": "1", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+        }
+        .organic-shadow {
+            box-shadow: 0 10px 40px -10px rgba(21, 32, 27, 0.12);
+        }
+        .premium-card {
+            background-color: theme('colors.surface-container-lowest');
+            border-radius: theme('borderRadius.xl');
+            border: 1px solid theme('colors.surface-variant');
+        }
+    </style>
+</head>
+<body class="antialiased font-body-md text-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface-dim docked full-width top-0 border-b border-outline-variant dark:border-outline shadow-sm z-50 sticky">
+<div class="flex justify-between items-center h-[72px] px-8 w-full max-w-[1280px] mx-auto">
+<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed">
+                Eternal Elegance
+            </div>
+<div class="hidden md:flex space-x-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="#">Home</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-semibold font-label-md text-label-md" href="#">Browse</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="#">Membership</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="#">Stories</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="#">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="font-label-lg text-label-lg text-secondary hover:text-secondary-container transition-colors">Login</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-lg text-label-lg hover:bg-primary-container transition-colors">Register</button>
+</div>
+</div>
+</nav>
+<main class="flex-grow max-w-[1280px] mx-auto w-full px-4 md:px-8 py-12 flex flex-col md:flex-row gap-8">
+<!-- Sidebar Navigation (Not explicitly requested in prompt but standard for a detailed profile view in a portal, omitting to focus on the canvas as per rules) -->
+<!-- Main Content Canvas -->
+<div class="w-full flex flex-col gap-8">
+<!-- Profile Header & Actions -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-2">Priya Sharma</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                        Mumbai, Maharashtra • 28 yrs • 5'6"
+                    </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="bg-surface-container-low text-primary px-6 py-3 rounded-full font-label-lg text-label-lg hover:bg-surface-variant transition-colors flex items-center gap-2 border border-outline-variant">
+<span class="material-symbols-outlined">favorite</span> Save Profile
+                    </button>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full font-label-lg text-label-lg hover:bg-primary-container transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined">mail</span> Contact Family
+                    </button>
+<button class="text-secondary hover:text-secondary-container font-label-lg text-label-lg border-b border-transparent hover:border-secondary transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">download</span> Download Biodata
+                    </button>
+</div>
+</div>
+<!-- Bento Grid Layout for Details -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Main Image / Carousel Area (Left) -->
+<div class="md:col-span-5 premium-card organic-shadow overflow-hidden flex flex-col h-[600px]">
+<div class="h-full w-full bg-surface-container-high relative">
+<img alt="Priya Sharma Profile Photo" class="w-full h-full object-cover" data-alt="A high-quality portrait of a sophisticated young Indian woman with dark hair, wearing an elegant muted beige and copper silk saree. The lighting is soft and natural, emphasizing a serene and premium aesthetic consistent with a high-end lifestyle brand. The background is a gently blurred, light botanical setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvlBjfmtUXZCZsOAn8RtZJcdfbx_CT0-MPULzrGf6cJPcfoiO70SdQHOBMDgV-gkjeLxqzi4JUExhUC0823MHwZxgGdSemwZWmX3QC1v0DoLPya4F_NYFnHk3QwcK3zBFMizeLwOfDay-007muLXJfo-W2MPgZdtFnC_DACwr831anoapeaoH-AMC3zHCx9argpoKfVh1piPRMWzdAsvoVhygxka-bdHw__SsBje_2OzRmyB6NSlX265baTlBUYPK6ilsWzijWYPM"/>
+<div class="absolute top-4 right-4 bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">verified</span> Unlocked Member
+                         </div>
+</div>
+</div>
+<!-- Details Grid (Right) -->
+<div class="md:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Personal Info -->
+<div class="premium-card p-6 organic-shadow col-span-2">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-secondary">person</span> Personal Synopsis
+                        </h2>
+<div class="grid grid-cols-2 gap-y-4 gap-x-8">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Religion/Caste</p>
+<p class="font-body-md text-body-md text-on-surface">Hindu, Brahmin</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Mother Tongue</p>
+<p class="font-body-md text-body-md text-on-surface">Hindi, English</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Marital Status</p>
+<p class="font-body-md text-body-md text-on-surface">Never Married</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Diet</p>
+<p class="font-body-md text-body-md text-on-surface">Vegetarian</p>
+</div>
+</div>
+</div>
+<!-- Education & Career -->
+<div class="premium-card p-6 organic-shadow">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-4 flex items-center gap-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-secondary">school</span> Education &amp; Career
+                        </h2>
+<div class="space-y-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Highest Education</p>
+<p class="font-body-md text-body-md text-on-surface">MBA, Finance (IIM Ahmedabad)</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Profession</p>
+<p class="font-body-md text-body-md text-on-surface">Investment Banker at JP Morgan</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Annual Income</p>
+<p class="font-body-md text-body-md text-on-surface">₹40L - ₹50L</p>
+</div>
+</div>
+</div>
+<!-- Family Details -->
+<div class="premium-card p-6 organic-shadow">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-4 flex items-center gap-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-secondary">family_restroom</span> Family Background
+                        </h2>
+<div class="space-y-4">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Family Type</p>
+<p class="font-body-md text-body-md text-on-surface">Nuclear Family</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Father's Occupation</p>
+<p class="font-body-md text-body-md text-on-surface">Retired Govt. Officer</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-1">Mother's Occupation</p>
+<p class="font-body-md text-body-md text-on-surface">Homemaker</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Lifestyle & Partner Preferences (Full Width) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Lifestyle -->
+<div class="premium-card p-8 organic-shadow bg-surface-container-lowest relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed-dim rounded-bl-full opacity-20 -mr-16 -mt-16 pointer-events-none"></div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Lifestyle &amp; Interests</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        I am a balanced individual who appreciates both the hustle of professional life and the serenity of quiet weekends. I enjoy exploring new culinary experiences, classical music, and sustainable living.
+                    </p>
+<div class="flex flex-wrap gap-3">
+<span class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md border border-outline-variant">Travel</span>
+<span class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md border border-outline-variant">Classical Music</span>
+<span class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md border border-outline-variant">Yoga</span>
+<span class="bg-surface-variant text-on-surface-variant px-4 py-2 rounded-full font-label-md text-label-md border border-outline-variant">Reading</span>
+</div>
+</div>
+<!-- Partner Preferences -->
+<div class="premium-card p-8 organic-shadow border-l-4 border-l-secondary">
+<h2 class="font-headline-md text-headline-md text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[32px]">favorite_border</span> Partner Expectations
+                    </h2>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-1">check_circle</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Age &amp; Height</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">28 - 33 years, 5'8" and above</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-1">check_circle</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Education &amp; Career</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Professionally qualified (MBA, Tech, Med) with stable career.</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-1">check_circle</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">Values</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Looking for someone who respects traditional values while embracing a modern, progressive outlook on life.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline relative bottom-0 w-full mt-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-8 py-12 max-w-[1280px] mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed mb-4">Eternal Elegance</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">© 2024 Eternal Elegance Matrimony. All rights reserved.</p>
+</div>
+<div class="col-span-1 md:col-span-2 flex justify-end gap-6 items-end">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm uppercase tracking-wider" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm uppercase tracking-wider" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm uppercase tracking-wider" href="#">FAQ</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-sm text-label-sm uppercase tracking-wider" href="#">Support</a>
+</div>
+</div>
+</footer>
+</body></html>

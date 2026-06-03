@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - Eternal Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#34302b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fff8f4",
+                        "primary-fixed-dim": "#adcebb",
+                        "secondary": "#8e4e12",
+                        "on-background": "#1f1b16",
+                        "primary": "#183628",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#eae1d9",
+                        "on-surface-variant": "#424844",
+                        "on-tertiary-fixed-variant": "#763312",
+                        "primary-fixed": "#c8ebd6",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#fcf2ea",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#022114",
+                        "inverse-on-surface": "#f9efe7",
+                        "on-surface": "#1f1b16",
+                        "secondary-container": "#fda866",
+                        "surface-dim": "#e2d8d1",
+                        "on-tertiary-container": "#fd9d74",
+                        "surface-container-highest": "#eae1d9",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#2f4d3e",
+                        "tertiary-fixed-dim": "#ffb597",
+                        "tertiary-container": "#763312",
+                        "on-tertiary-fixed": "#360f00",
+                        "background": "#fff8f4",
+                        "tertiary": "#591d00",
+                        "on-secondary-fixed": "#2f1400",
+                        "on-secondary-fixed-variant": "#703800",
+                        "outline-variant": "#c1c8c2",
+                        "on-secondary-container": "#763b00",
+                        "secondary-fixed-dim": "#ffb781",
+                        "outline": "#727973",
+                        "surface-container": "#f6ece5",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface": "#fff8f4",
+                        "surface-tint": "#466555",
+                        "primary-container": "#2f4d3e",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-container-high": "#f0e6df",
+                        "secondary-fixed": "#ffdcc4",
+                        "inverse-primary": "#adcebb",
+                        "on-primary-container": "#9cbdaa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-sm": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "display": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["10px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface-dim shadow-sm border-b border-outline-variant dark:border-outline docked full-width top-0 z-50">
+<div class="flex justify-between items-center h-[72px] px-8 w-full max-w-[1280px] mx-auto">
+<div class="font-display text-display text-primary dark:text-primary-fixed">
+                Eternal Elegance
+            </div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200" href="#">Browse</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200" href="#">Membership</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200" href="#">Stories</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200" href="#">About</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-semibold hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200 scale-95 transition-transform duration-150" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="font-label-md text-label-md text-primary dark:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all duration-200 px-4 py-2 rounded-full">Login</button>
+<button class="font-label-md text-label-md bg-secondary text-on-secondary px-6 py-2 rounded-full hover:bg-secondary/90 transition-colors">Register</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Page Header -->
+<div class="mb-16 text-center md:text-left">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Get in Touch</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">We are here to assist you on your journey. Reach out through any of our channels or send us a message directly.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24">
+<!-- Left Column: Contact Cards -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Phone Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/30 shadow-[0_20px_40px_-15px_rgba(24,54,40,0.08)] flex items-start gap-6 hover:-translate-y-1 transition-transform duration-300">
+<div class="bg-primary-container/10 p-4 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="call">call</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Phone</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Available Mon-Fri, 9am - 6pm EST</p>
+<a class="font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="tel:+18001234567">+1 (800) 123-4567</a>
+</div>
+</div>
+<!-- WhatsApp Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/30 shadow-[0_20px_40px_-15px_rgba(24,54,40,0.08)] flex items-start gap-6 hover:-translate-y-1 transition-transform duration-300">
+<div class="bg-primary-container/10 p-4 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="forum">forum</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">WhatsApp</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Quick responses for urgent inquiries</p>
+<a class="font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">Message Us</a>
+</div>
+</div>
+<!-- Email Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant/30 shadow-[0_20px_40px_-15px_rgba(24,54,40,0.08)] flex items-start gap-6 hover:-translate-y-1 transition-transform duration-300">
+<div class="bg-primary-container/10 p-4 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="mail">mail</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Email</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">For detailed requests and support</p>
+<a class="font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="mailto:concierge@eternalelegance.com">concierge@eternalelegance.com</a>
+</div>
+</div>
+</div>
+<!-- Right Column: Form -->
+<div class="lg:col-span-7">
+<div class="bg-surface-container p-8 md:p-12 rounded-xl shadow-[0_30px_60px_-20px_rgba(24,54,40,0.12)]">
+<h2 class="font-headline-md text-headline-md text-primary mb-8 border-b border-outline-variant/50 pb-4">Send a Message</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- First Name -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="firstName">First Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-background focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors outline-none" id="firstName" placeholder="Jane" type="text"/>
+</div>
+<!-- Last Name -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="lastName">Last Name</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-background focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors outline-none" id="lastName" placeholder="Doe" type="text"/>
+</div>
+</div>
+<!-- Email -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="email">Email Address</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-background focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors outline-none" id="email" placeholder="jane.doe@example.com" type="email"/>
+</div>
+<!-- Inquiry Type -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="inquiryType">Subject</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-background focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors outline-none appearance-none cursor-pointer" id="inquiryType">
+<option>Membership Inquiry</option>
+<option>Support / Technical Issue</option>
+<option>Partnership Opportunities</option>
+<option>Other</option>
+</select>
+</div>
+<!-- Message -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="message">Message</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-background focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors outline-none resize-none" id="message" placeholder="How can we assist you today?" rows="5"></textarea>
+</div>
+<!-- Submit Button -->
+<div class="pt-4">
+<button class="w-full md:w-auto bg-primary text-on-primary font-label-lg text-label-lg px-12 py-4 rounded-full hover:bg-primary-container transition-colors flex items-center justify-center gap-2" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="send">send</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline relative bottom-0 w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-8 py-12 max-w-[1280px] mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed mb-4">Eternal Elegance</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant max-w-sm">
+                    Curating connections with refined serenity and heritage craftsmanship.
+                </p>
+</div>
+<div class="col-span-1">
+<ul class="space-y-3">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<ul class="space-y-3">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">FAQ</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Support</a></li>
+</ul>
+</div>
+</div>
+<div class="text-center pb-8 pt-4 border-t border-outline-variant/30">
+<p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Eternal Elegance Matrimony. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

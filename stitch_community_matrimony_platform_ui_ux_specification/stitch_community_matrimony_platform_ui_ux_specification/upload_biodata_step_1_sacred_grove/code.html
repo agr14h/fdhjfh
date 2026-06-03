@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Member Dashboard - Upload Biodata</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#34302b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-bright": "#fff8f4",
+                        "primary-fixed-dim": "#adcebb",
+                        "secondary": "#8e4e12",
+                        "on-background": "#1f1b16",
+                        "primary": "#183628",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#eae1d9",
+                        "on-surface-variant": "#424844",
+                        "on-tertiary-fixed-variant": "#763312",
+                        "primary-fixed": "#c8ebd6",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#fcf2ea",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#022114",
+                        "inverse-on-surface": "#f9efe7",
+                        "on-surface": "#1f1b16",
+                        "secondary-container": "#fda866",
+                        "surface-dim": "#e2d8d1",
+                        "on-tertiary-container": "#fd9d74",
+                        "surface-container-highest": "#eae1d9",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#2f4d3e",
+                        "tertiary-fixed-dim": "#ffb597",
+                        "tertiary-container": "#763312",
+                        "on-tertiary-fixed": "#360f00",
+                        "background": "#fff8f4",
+                        "tertiary": "#591d00",
+                        "on-secondary-fixed": "#2f1400",
+                        "on-secondary-fixed-variant": "#703800",
+                        "outline-variant": "#c1c8c2",
+                        "on-secondary-container": "#763b00",
+                        "secondary-fixed-dim": "#ffb781",
+                        "outline": "#727973",
+                        "surface-container": "#f6ece5",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface": "#fff8f4",
+                        "surface-tint": "#466555",
+                        "primary-container": "#2f4d3e",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface-container-high": "#f0e6df",
+                        "secondary-fixed": "#ffdcc4",
+                        "inverse-primary": "#adcebb",
+                        "on-primary-container": "#9cbdaa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-sm": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "display": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-sm": ["10px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .custom-shadow-base {
+            box-shadow: 0 4px 20px rgba(24, 54, 40, 0.08);
+        }
+        .custom-shadow-elevated {
+            box-shadow: 0 8px 40px rgba(24, 54, 40, 0.12);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex font-body-md">
+<!-- SideNavBar Component -->
+<nav class="hidden md:flex flex-col bg-surface h-screen fixed left-0 top-0 border-r border-outline-variant w-[280px] p-4 custom-shadow-base z-10">
+<div class="mb-8 px-4 py-2">
+<h1 class="font-display text-display text-primary tracking-tight text-3xl">Eternal Elegance</h1>
+</div>
+<div class="flex items-center gap-4 mb-8 px-4 pb-6 border-b border-outline-variant">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0 border-2 border-primary-fixed-dim">
+<img alt="User Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8fax9xEBocwa_7Kw4P4TFClTGIdrva8Dk4FORxyym5r912hbsqUOSeOHT7iU0pCZc3LRIjCE1cBlwm_hdWk9dkwCLCJYcv7n-cBjF--gNAXbR6DxMLc1UHGi8ng6b_AkllIzadHiAW9tnp2d6taA720R20-8xOL89r7JKAXOewO8hzFQlnd8LRar3gaT8ozqKBR8_ryNfuBMBnd3q3dIQixZu2jpoUDV6HSbXYTblCfN7C4FRV8lnHGnqh7ZqRgwUatDoz_lk3Fg"/>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary text-xl">Member Portal</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Manage your profile</p>
+</div>
+</div>
+<ul class="flex flex-col gap-2 flex-grow">
+<!-- Inactive -->
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-r-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" data-weight="regular">dashboard</span>
+                    Dashboard
+                </a>
+</li>
+<!-- Active State - Intent Matches "Profile/Dashboard Settings" implicitly for Upload Biodata -->
+<li>
+<a class="flex items-center gap-3 px-4 py-3 bg-primary-fixed text-on-primary-fixed border-l-4 border-primary rounded-r-lg font-label-md text-label-md transition-transform translate-x-1 custom-shadow-base" href="#">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">settings</span>
+                    Settings
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-r-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" data-weight="regular">favorite</span>
+                    Matches
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-r-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" data-weight="regular">star</span>
+                    Interests
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-r-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" data-weight="regular">mail</span>
+                    Messages
+                </a>
+</li>
+</ul>
+<div class="mt-auto px-4 pt-6 border-t border-outline-variant">
+<button class="w-full bg-secondary text-on-secondary rounded-full py-3 px-4 font-label-lg text-label-lg hover:opacity-90 transition-opacity">
+                Upgrade to Premium
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow md:ml-[280px] p-margin-mobile md:p-margin-desktop min-h-screen">
+<div class="max-w-4xl mx-auto">
+<!-- Header -->
+<header class="mb-12">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2">Upload Biodata</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Step 1 of 3: Provide your foundational details and primary photos.</p>
+</header>
+<!-- Multi-step Indicator -->
+<div class="mb-12">
+<div class="flex items-center justify-between relative">
+<!-- Connecting Line -->
+<div class="absolute left-0 top-1/2 transform -translate-y-1/2 w-full h-[2px] bg-surface-container-high -z-10"></div>
+<div class="absolute left-0 top-1/2 transform -translate-y-1/2 w-[33%] h-[2px] bg-primary -z-10"></div>
+<!-- Step 1 (Active) -->
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-lg text-label-lg custom-shadow-base">
+                            1
+                        </div>
+<span class="font-label-md text-label-md text-primary">Biodata</span>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-lg text-label-lg">
+                            2
+                        </div>
+<span class="font-label-md text-label-md text-on-surface-variant">Preferences</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-lg text-label-lg">
+                            3
+                        </div>
+<span class="font-label-md text-label-md text-on-surface-variant">Verification</span>
+</div>
+</div>
+</div>
+<!-- Upload Area -->
+<div class="bg-surface-container-lowest rounded-xl p-8 custom-shadow-elevated mb-8 border border-surface-variant">
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Document Upload</h3>
+<!-- Drag and Drop Zone -->
+<div class="border-2 border-dashed border-outline-variant hover:border-secondary transition-colors rounded-xl p-12 flex flex-col items-center justify-center text-center bg-surface cursor-pointer mb-8 group">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center mb-4 group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl" data-weight="regular">upload_file</span>
+</div>
+<h4 class="font-label-lg text-label-lg text-on-background mb-2">Drag &amp; Drop your Biodata PDF</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Supported formats: PDF, DOCX. Max size: 5MB.</p>
+<button class="bg-primary-container text-on-primary-container rounded-full py-2 px-6 font-label-md text-label-md hover:opacity-90 transition-opacity">
+                        Browse Files
+                    </button>
+</div>
+<!-- Divider -->
+<hr class="border-t border-surface-container-high my-8"/>
+<h3 class="font-headline-md text-headline-md text-primary mb-6">Photo Gallery</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Upload clear, recent photos. The first photo will be your profile avatar.</p>
+<!-- Photo Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Uploaded Image Slot 1 (Primary) -->
+<div class="relative aspect-square rounded-lg overflow-hidden border border-outline-variant custom-shadow-base group">
+<img alt="Uploaded Profile Photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqIZBSs9tp73IhlZWBXKGf9YiTZaypCDjpHHRIPfNOCe9bouf5HI4jbflw5FphFJoT2S_oJEXC6h3myhAXqktPkbQ7P3OFRDy_1DSQ1AbYIsArvud2TO_KX53fu7zJO1-7GXe0fmyvpm0M6U-WaJQ_PU5gUlKHzL3ql3vH4H-GSi5MaqHNOEfh7i0xo0sS024F0jeoeAzhRvrcbDyODx0GuKT08reWQ5MKib0nL8kQ5drspciDn5Ee9HBZ3KSpGcgHy0WzZllC8IA"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="text-on-primary bg-inverse-surface/50 rounded-full p-2 hover:bg-inverse-surface/80 transition-colors">
+<span class="material-symbols-outlined" data-weight="regular">delete</span>
+</button>
+</div>
+<div class="absolute top-2 left-2 bg-secondary text-on-secondary px-2 py-1 rounded-full font-label-sm text-label-sm">Primary</div>
+</div>
+<!-- Uploaded Image Slot 2 -->
+<div class="relative aspect-square rounded-lg overflow-hidden border border-outline-variant custom-shadow-base group">
+<img alt="Uploaded Profile Photo 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkLtvO0iSSrDZjx_C3KA-7VPP7wZo6sN5clJlOccQfRU0G0JLW31XRZ5SuIOso6gHRxTYwgVDgIHl7hhg3a8EC42jNbDfDOb5EUSGVOqSGJaWtvrl-XxO5tGM8tABz49Z4SXm0p3B8cZOoz1SvVSOw3crIElAkADidqiQ7qVtCzfGd2yOkVn_FgpNJf3omad8ikZQari1zJ0h7mEIzMtMfvR-PXLPuhDr1CcT-BY212petsDf-nXd-Qa_rHz1Nmf_tJkBRXpXIxco"/>
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="text-on-primary bg-inverse-surface/50 rounded-full p-2 hover:bg-inverse-surface/80 transition-colors">
+<span class="material-symbols-outlined" data-weight="regular">delete</span>
+</button>
+</div>
+</div>
+<!-- Empty Upload Slots -->
+<div class="aspect-square rounded-lg border-2 border-dashed border-outline-variant flex flex-col items-center justify-center bg-surface hover:border-secondary transition-colors cursor-pointer text-on-surface-variant">
+<span class="material-symbols-outlined mb-2" data-weight="regular">add_a_photo</span>
+<span class="font-label-sm text-label-sm">Add Photo</span>
+</div>
+<div class="aspect-square rounded-lg border-2 border-dashed border-outline-variant flex flex-col items-center justify-center bg-surface hover:border-secondary transition-colors cursor-pointer text-on-surface-variant">
+<span class="material-symbols-outlined mb-2" data-weight="regular">add_a_photo</span>
+<span class="font-label-sm text-label-sm">Add Photo</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex justify-between items-center mt-8">
+<button class="text-on-surface-variant hover:text-primary transition-colors font-label-lg text-label-lg border-b border-transparent hover:border-primary pb-1">
+                    Save as Draft
+                </button>
+<button class="bg-primary text-on-primary rounded-full py-3 px-8 font-label-lg text-label-lg hover:opacity-90 transition-opacity custom-shadow-base flex items-center gap-2">
+                    Continue to Step 2
+                    <span class="material-symbols-outlined text-sm" data-weight="regular">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Account Settings - Member Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#ffb781",
+                    "on-primary-fixed-variant": "#2f4d3e",
+                    "surface-bright": "#fff8f4",
+                    "primary": "#183628",
+                    "primary-container": "#2f4d3e",
+                    "outline": "#727973",
+                    "on-secondary-container": "#763b00",
+                    "on-primary-container": "#9cbdaa",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#ffdcc4",
+                    "secondary-container": "#fda866",
+                    "on-tertiary-container": "#fd9d74",
+                    "tertiary": "#591d00",
+                    "surface-variant": "#eae1d9",
+                    "on-tertiary-fixed": "#360f00",
+                    "surface": "#fff8f4",
+                    "on-tertiary-fixed-variant": "#763312",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#ffdbcd",
+                    "outline-variant": "#c1c8c2",
+                    "primary-fixed-dim": "#adcebb",
+                    "on-surface-variant": "#424844",
+                    "on-background": "#1f1b16",
+                    "surface-container-highest": "#eae1d9",
+                    "on-primary-fixed": "#022114",
+                    "background": "#fff8f4",
+                    "on-secondary-fixed": "#2f1400",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb597",
+                    "tertiary-container": "#763312",
+                    "on-surface": "#1f1b16",
+                    "inverse-on-surface": "#f9efe7",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#c8ebd6",
+                    "on-secondary-fixed-variant": "#703800",
+                    "surface-container-high": "#f0e6df",
+                    "secondary": "#8e4e12",
+                    "surface-dim": "#e2d8d1",
+                    "surface-tint": "#466555",
+                    "surface-container-low": "#fcf2ea",
+                    "inverse-primary": "#adcebb",
+                    "surface-container": "#f6ece5",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#34302b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "margin-mobile": "16px",
+                    "unit": "8px",
+                    "container-max": "1280px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "body-sm": [
+                            "Inter"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ],
+                    "headline-sm": [
+                            "Playfair Display"
+                    ],
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "label-md": [
+                            "Inter"
+                    ],
+                    "display": [
+                            "Playfair Display"
+                    ],
+                    "headline-lg": [
+                            "Playfair Display"
+                    ],
+                    "label-lg": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "headline-lg-mobile": [
+                            "Playfair Display"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-sm": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "10px",
+                            {
+                                    "lineHeight": "1",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-sm": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-md": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "display": [
+                            "64px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-lg": [
+                            "14px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .noise-bg {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+        }
+        .organic-shadow {
+            box-shadow: 0 20px 40px -10px rgba(21, 32, 27, 0.08);
+        }
+        .organic-shadow-hover:hover {
+            box-shadow: 0 30px 50px -15px rgba(21, 32, 27, 0.12);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface noise-bg min-h-screen antialiased flex flex-col md:flex-row">
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex flex-col gap-2 p-4 w-[280px] h-full fixed left-0 top-[72px] bg-surface border-r border-outline-variant z-40">
+<div class="px-4 py-6 mb-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-1">Member Portal</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Manage your profile</p>
+</div>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">favorite</span>
+<span class="font-label-md text-label-md">Matches</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">star</span>
+<span class="font-label-md text-label-md">Interests</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">mail</span>
+<span class="font-label-md text-label-md">Messages</span>
+</a>
+<!-- Active Tab -->
+<a class="flex items-center gap-4 px-4 py-3 bg-primary-fixed text-on-primary-fixed border-l-4 border-primary rounded-r-lg group scale-95 origin-left transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+<div class="mt-auto px-4 py-6">
+<button class="w-full py-3 px-6 rounded-full bg-tertiary-container text-on-tertiary-container font-label-md text-label-md hover:opacity-90 transition-opacity">
+                Upgrade to Premium
+            </button>
+</div>
+</nav>
+<!-- TopNavBar (Mobile Header - Simplified since side nav is hidden) -->
+<header class="md:hidden flex justify-between items-center h-[72px] px-8 w-full bg-surface border-b border-outline-variant shadow-sm sticky top-0 z-50">
+<span class="font-display text-headline-lg-mobile text-primary">Eternal Elegance</span>
+<button class="text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 md:ml-[280px] pt-8 md:pt-32 pb-24 px-4 md:px-margin-desktop max-w-[1280px]">
+<!-- Header -->
+<header class="mb-12">
+<h1 class="font-headline-lg md:font-headline-lg text-headline-lg md:text-headline-lg text-primary mb-2">Account Settings</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Manage your privacy preferences, notification settings, and subscription details to ensure a tailored and secure experience.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Navigation/Anchors (Sticky) -->
+<div class="hidden lg:block lg:col-span-3">
+<div class="sticky top-40 space-y-2">
+<a class="block px-4 py-2 font-label-lg text-label-lg text-primary border-l-2 border-primary" href="#privacy">Account Privacy</a>
+<a class="block px-4 py-2 font-label-lg text-label-lg text-on-surface-variant border-l-2 border-transparent hover:border-outline-variant transition-colors" href="#notifications">Notifications</a>
+<a class="block px-4 py-2 font-label-lg text-label-lg text-on-surface-variant border-l-2 border-transparent hover:border-outline-variant transition-colors" href="#subscription">Subscription</a>
+</div>
+</div>
+<!-- Right Column: Settings Content -->
+<div class="lg:col-span-9 space-y-12">
+<!-- Account Privacy Section -->
+<section class="scroll-mt-40" id="privacy">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">visibility</span>
+                        Account Privacy
+                    </h2>
+<div class="bg-surface-container-lowest rounded-[16px] p-6 md:p-8 organic-shadow border border-outline-variant/30">
+<!-- Toggle Item 1 -->
+<div class="flex items-center justify-between pb-6 border-b border-surface-container-high mb-6">
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface mb-1">Profile Visibility</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Allow your profile to be visible in search results and matching algorithms.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer ml-4 shrink-0">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Toggle Item 2 -->
+<div class="flex items-center justify-between pb-6 border-b border-surface-container-high mb-6">
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface mb-1">Show Online Status</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Let other members see when you are actively using the portal.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer ml-4 shrink-0">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Select Item -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface mb-1">Who can message me?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Control who can initiate conversations.</p>
+</div>
+<div class="shrink-0 w-full sm:w-auto">
+<select class="w-full bg-surface-container border-outline-variant text-on-surface font-body-sm text-body-sm rounded-lg focus:ring-primary focus:border-primary">
+<option>Verified Members Only</option>
+<option>Premium Members Only</option>
+<option>Anyone</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+<!-- Notification Preferences Section -->
+<section class="scroll-mt-40" id="notifications">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">notifications_active</span>
+                        Notification Preferences
+                    </h2>
+<div class="bg-surface-container-lowest rounded-[16px] p-6 md:p-8 organic-shadow border border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Email Notifications -->
+<div>
+<h3 class="font-label-lg text-label-lg text-primary mb-4 pb-2 border-b border-surface-container-high">Email Alerts</h3>
+<div class="space-y-4">
+<label class="flex items-start gap-3 cursor-pointer group">
+<input checked="" class="mt-1 rounded text-primary-container focus:ring-primary-container bg-surface-container border-outline-variant" type="checkbox"/>
+<div>
+<span class="block font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">New Matches</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Daily digest of new potential partners.</span>
+</div>
+</label>
+<label class="flex items-start gap-3 cursor-pointer group">
+<input checked="" class="mt-1 rounded text-primary-container focus:ring-primary-container bg-surface-container border-outline-variant" type="checkbox"/>
+<div>
+<span class="block font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Messages</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Instant alerts for new inbox messages.</span>
+</div>
+</label>
+</div>
+</div>
+<!-- SMS Notifications -->
+<div>
+<h3 class="font-label-lg text-label-lg text-primary mb-4 pb-2 border-b border-surface-container-high">SMS Alerts</h3>
+<div class="space-y-4">
+<label class="flex items-start gap-3 cursor-pointer group">
+<input class="mt-1 rounded text-primary-container focus:ring-primary-container bg-surface-container border-outline-variant" type="checkbox"/>
+<div>
+<span class="block font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Profile Views</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Real-time alerts when someone views you.</span>
+</div>
+</label>
+<label class="flex items-start gap-3 cursor-pointer group">
+<input checked="" class="mt-1 rounded text-primary-container focus:ring-primary-container bg-surface-container border-outline-variant" type="checkbox"/>
+<div>
+<span class="block font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Security Alerts</span>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Important account activity notices.</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Subscription Management Section -->
+<section class="scroll-mt-40" id="subscription">
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">workspace_premium</span>
+                        Subscription Management
+                    </h2>
+<div class="bg-surface-container-low rounded-[16px] p-1 border border-outline-variant/50 relative overflow-hidden group">
+<!-- Premium styling background accent -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-fixed opacity-20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:opacity-30 transition-opacity"></div>
+<div class="bg-surface-container-lowest rounded-[14px] p-6 md:p-8 relative z-10">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Standard Membership</h3>
+<span class="bg-surface-variant text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded-full">Active</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Your current plan includes basic profile viewing and limited messaging.</p>
+</div>
+<div class="text-left md:text-right">
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-1">Next billing date</p>
+<p class="font-label-lg text-label-lg text-on-surface">Free Tier</p>
+</div>
+</div>
+<div class="bg-surface-bright rounded-xl p-6 border border-surface-container-high mb-8">
+<h4 class="font-label-lg text-label-lg text-secondary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+                                    Upgrade to Premium Elegance
+                                </h4>
+<ul class="space-y-3 mb-6">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface">Unlimited messaging and advanced search filters.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface">See who liked your profile and read receipts.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span>
+<span class="font-body-sm text-body-sm text-on-surface">Priority placement in search results.</span>
+</li>
+</ul>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="px-8 py-3 bg-secondary-container text-on-secondary-container rounded-full font-label-lg text-label-lg hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+                                    Upgrade Now
+                                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<button class="px-8 py-3 bg-transparent text-primary rounded-full font-label-lg text-label-lg hover:bg-surface-container transition-colors border border-outline-variant">
+                                    Manage Payment Methods
+                                </button>
+</div>
+</div>
+</div>
+</section>
+<div class="pt-8 mt-8 border-t border-surface-container-high flex justify-end">
+<button class="px-8 py-3 bg-primary-container text-on-primary-container rounded-full font-label-lg text-label-lg hover:bg-primary transition-colors organic-shadow">
+                        Save All Changes
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full bg-surface border-t border-outline-variant z-50 flex justify-around items-center h-[72px] pb-safe">
+<a class="flex flex-col items-center gap-1 p-2 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-label-sm text-label-sm">Matches</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary font-semibold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</a>
+</nav>
+<script>
+        // Simple script to highlight active section in sidebar based on scroll position
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.sticky a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary', 'border-primary');
+                link.classList.add('text-on-surface-variant', 'border-transparent');
+                if (link.getAttribute('href').includes(current) && current !== '') {
+                    link.classList.add('text-primary', 'border-primary');
+                    link.classList.remove('text-on-surface-variant', 'border-transparent');
+                }
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Member Favorites - Eternal Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c1c8c2",
+                        "on-secondary-container": "#763b00",
+                        "surface-container-highest": "#eae1d9",
+                        "surface-variant": "#eae1d9",
+                        "surface-container": "#f6ece5",
+                        "secondary-container": "#fda866",
+                        "on-secondary-fixed": "#2f1400",
+                        "surface-tint": "#466555",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#703800",
+                        "background": "#fff8f4",
+                        "surface-container-high": "#f0e6df",
+                        "primary-fixed-dim": "#adcebb",
+                        "secondary-fixed-dim": "#ffb781",
+                        "on-primary-fixed-variant": "#2f4d3e",
+                        "surface-bright": "#fff8f4",
+                        "secondary": "#8e4e12",
+                        "surface-container-low": "#fcf2ea",
+                        "on-surface-variant": "#424844",
+                        "on-background": "#1f1b16",
+                        "tertiary": "#591d00",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#2f4d3e",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdbcd",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#360f00",
+                        "inverse-on-surface": "#f9efe7",
+                        "outline": "#727973",
+                        "primary": "#183628",
+                        "tertiary-container": "#763312",
+                        "surface": "#fff8f4",
+                        "on-primary-fixed": "#022114",
+                        "on-primary-container": "#9cbdaa",
+                        "on-surface": "#1f1b16",
+                        "surface-dim": "#e2d8d1",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#fd9d74",
+                        "tertiary-fixed-dim": "#ffb597",
+                        "secondary-fixed": "#ffdcc4",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#34302b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#763312",
+                        "inverse-primary": "#adcebb",
+                        "primary-fixed": "#c8ebd6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "headline-sm": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["10px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 40px rgba(21, 32, 27, 0.08);
+        }
+    </style>
+</head>
+<body class="flex h-screen overflow-hidden antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col h-full py-unit-margin-desktop space-y-4 bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container font-body-md text-body-md w-64 shadow-[10px_0_30px_rgba(21,32,27,0.12)] shrink-0 z-10">
+<div class="px-6 mb-8">
+<div class="font-headline-sm text-headline-sm text-on-primary dark:text-primary-fixed mb-6">Eternal Elegance</div>
+<div class="flex items-center gap-4">
+<img alt="User Profile" class="w-12 h-12 rounded-full border-2 border-primary-fixed object-cover" data-alt="A portrait of a sophisticated woman smiling softly. Soft, natural lighting highlights her elegant features. The background is a muted, warm studio tone consistent with a premium lifestyle aesthetic. The colors are earthy and refined, focusing on soft warm browns and creamy whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp-BiUzvCRjXrgwz7E_6JfVkpIQiZgYOiUp2isug-CrFa_bPmm0RpfpgdDd7BYhQFu7R3tqpbtVemW-rIdbE9HnBBfpOkNls4stNLcgHNrkwYHwfqpmvekFk4uV6HGk8vMli-xpSR_gj398TgUZM_aCyjakobvJ-fd-90WpXlMfHaUgj49E8LmzVpXrkY5JkKqzlNHhkNOGfX5aDKExaq5bsUB4Dzhzp3n6TNmIeeS2rWb0zxSlALCsq4kKVKydWncW7-tD7Kbbu0"/>
+<div>
+<div class="font-label-lg text-label-lg text-on-primary">Member Portal</div>
+<div class="font-label-sm text-label-sm text-on-primary/70 mt-1">Premium Tier</div>
+</div>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto px-4 space-y-2">
+<a class="flex items-center gap-3 text-on-primary/70 dark:text-on-primary-container/70 hover:text-on-primary mx-2 px-4 py-3 transition-colors hover:bg-primary-fixed-dim/10 dark:hover:bg-primary/20 rounded-full translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary/70 dark:text-on-primary-container/70 hover:text-on-primary mx-2 px-4 py-3 transition-colors hover:bg-primary-fixed-dim/10 dark:hover:bg-primary/20 rounded-full translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person_search</span>
+<span>Member Search</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary/70 dark:text-on-primary-container/70 hover:text-on-primary mx-2 px-4 py-3 transition-colors hover:bg-primary-fixed-dim/10 dark:hover:bg-primary/20 rounded-full translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">auto_awesome</span>
+<span>Biodata AI</span>
+</a>
+<a class="flex items-center gap-3 bg-secondary dark:bg-secondary-container text-on-secondary dark:text-on-secondary-container rounded-full mx-2 px-4 py-3 hover:bg-primary-fixed-dim/10 dark:hover:bg-primary/20 translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>Interests</span>
+</a>
+<a class="flex items-center gap-3 text-on-primary/70 dark:text-on-primary-container/70 hover:text-on-primary mx-2 px-4 py-3 transition-colors hover:bg-primary-fixed-dim/10 dark:hover:bg-primary/20 rounded-full translate-x-1 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span>Settings</span>
+</a>
+</div>
+<div class="px-6 mt-auto space-y-4">
+<button class="w-full bg-surface-container-highest text-on-surface hover:bg-surface-dim py-3 rounded-full font-label-md text-label-md transition-colors">Upgrade Plan</button>
+<div class="flex flex-col space-y-2 border-t border-on-primary/20 pt-4">
+<a class="flex items-center gap-3 text-on-primary/70 hover:text-on-primary transition-colors text-body-sm font-body-sm" href="#">
+<span class="material-symbols-outlined text-lg">help_outline</span> Support
+                </a>
+<a class="flex items-center gap-3 text-on-primary/70 hover:text-on-primary transition-colors text-body-sm font-body-sm" href="#">
+<span class="material-symbols-outlined text-lg">logout</span> Logout
+                </a>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto bg-background relative">
+<!-- Decorative Header Background -->
+<div class="absolute top-0 left-0 w-full h-64 bg-surface-container-low opacity-50 z-0"></div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-16">
+<header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-surface-dim pb-8">
+<div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-2">Saved Interests</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+                        12 Saved Profiles
+                    </p>
+</div>
+<!-- Filter/Sort -->
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-6 py-2 rounded-full border border-outline-variant bg-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-[18px]">tune</span> Filter
+                    </button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-primary text-on-primary hover:bg-primary/90 transition-colors font-label-md text-label-md shadow-md shadow-primary/20">
+<span class="material-symbols-outlined text-[18px]">sort</span> Sort: Recent
+                    </button>
+</div>
+</header>
+<!-- Grid Content -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Profile Card 1 -->
+<article class="bg-surface-container-lowest rounded-[16px] overflow-hidden soft-shadow group relative border border-surface-dim">
+<button class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-surface/80 backdrop-blur-sm flex items-center justify-center text-error hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent z-10"></div>
+<img alt="Profile picture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A portrait of a handsome man in his early thirties. He has a warm, confident smile and is dressed in a smart casual linen shirt. The background is a softly blurred architectural setting with warm, indirect sunlight. The mood is approachable, elegant, and grounded in the primary brand style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5s9JVwcvQLEojVioLimrKReL4lWbdVGvD7uEYGAOkYm5MnSVqDWa2ezAbQ12P8upqIBvs4VNUvaNYXeFDeGKmAsBwREpLneMIn89_4qcYa5SKjEtgg82vG_NWxQxdQ6EM8mZxBjQ43Vv77NYuLGZFstX1tSzxfuu-sASWfWXkzlHoCJKH5wE_3IO_KO6LP_R-h0GftmfqlmJ-iVMt3dpdMywc_JjV0RmnoBqvv65T8pf0mk52ZlRdVf0_7Lb_hk68iYnOWJ8FJUM"/>
+<div class="absolute bottom-0 left-0 p-6 z-20 w-full">
+<h2 class="font-headline-sm text-headline-sm text-on-primary mb-1">Julian Thorne, 32</h2>
+<p class="font-body-sm text-body-sm text-on-primary/80 flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-[16px]">location_on</span> Seattle, WA
+                            </p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">Architect</span>
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">INFJ</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Profile Card 2 -->
+<article class="bg-surface-container-lowest rounded-[16px] overflow-hidden soft-shadow group relative border border-surface-dim">
+<button class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-surface/80 backdrop-blur-sm flex items-center justify-center text-error hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent z-10"></div>
+<img alt="Profile picture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A portrait of an elegant woman looking slightly off-camera. She wears a minimalist silk blouse in a warm terracotta hue. The lighting is soft and natural, casting delicate shadows that enhance the refined, serene mood. The setting suggests a premium, tasteful lifestyle consistent with the brand's aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChiw3oaN_gqUlmNc5TkIurNSrPZPeY7hDfpcEXd56lx64B0fSmHZizoAaGiWc91tO1ZnQTHFx1qq_XmUaUSmnqz3GPLoX34tFydkUlhQo6fg85Ti-e1mkLp4RKEiMsBrmGIn92MxrhotycyTFV8R2wE_XcAcgQl7TwbCN5h2IrF1p1Ru7uax_cUhazdIbilUo5Q0kd1wSlfiNip5lZdYmpq-QePKpCJPqbXEMfdy7pD6TJ88JElRGc6uxORD3gxgovvhZru66nTnc"/>
+<div class="absolute bottom-0 left-0 p-6 z-20 w-full">
+<h2 class="font-headline-sm text-headline-sm text-on-primary mb-1">Elena Vance, 29</h2>
+<p class="font-body-sm text-body-sm text-on-primary/80 flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-[16px]">location_on</span> Portland, OR
+                            </p>
+<div class="flex gap-2 flex-wrap">
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">Botanist</span>
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">ENFP</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Profile Card 3 -->
+<article class="bg-surface-container-lowest rounded-[16px] overflow-hidden soft-shadow group relative border border-surface-dim">
+<button class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-surface/80 backdrop-blur-sm flex items-center justify-center text-error hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent z-10"></div>
+<img alt="Profile picture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A distinguished man in a well-tailored dark green suit jacket. He has a calm, confident expression. The background features subtle textures of aged metal and dark wood, reflecting a premium, heritage aesthetic. The lighting is dramatic yet warm, emphasizing deep shadows and rich banyan greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpdTGjQdPEaunS4yQqYMbceA3iN1TwA62oQcYrIVHR5K3E9BoyaO17GSTOEFLuigQpAkqsN1vEY-UjCVN3oR82tKBeKVVIDBnCIqf0Gy9sGM0-PKyJaWJZ4c-POBJQbYWWo6Ic7T9SFFxb_m8Ep63Ro6uNQXpuzO73Yti7e6Zp_rLBGlBH1ZvqW2fCB2D0CGPWlSCLcTU7OOdTOiplvvJifXNU6aClu5ulIR7pq2bHuwQwTHo4IN12M8lilU8iupdBrnVlR4AE3Ik"/>
+<div class="absolute bottom-0 left-0 p-6 z-20 w-full">
+<h2 class="font-headline-sm text-headline-sm text-on-primary mb-1">Marcus Wright, 35</h2>
+<p class="font-body-sm text-body-sm text-on-primary/80 flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-[16px]">location_on</span> San Francisco, CA
+                            </p>
+<div class="flex gap-2 flex-wrap">
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">Lawyer</span>
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">ENTJ</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Profile Card 4 -->
+<article class="bg-surface-container-lowest rounded-[16px] overflow-hidden soft-shadow group relative border border-surface-dim">
+<button class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-surface/80 backdrop-blur-sm flex items-center justify-center text-error hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent z-10"></div>
+<img alt="Profile picture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A portrait of a vibrant woman with curly hair, smiling joyfully. She is wearing a soft, linen textured top. The setting is bright and airy, with subtle organic elements like plants slightly out of focus in the background. The overall tone is refined, serene, and deeply rooted in the luxury lifestyle aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASxaKja_XQuXuIladw6gt39zhWCMKKZku6-kCTQXGOy0MRGBy-DFbevmq8cvhSY6Y-af_geDjtJG60iG_H0vg1P1ZNf05_QLWOEqw9rBeAYfMcDHK6pXJVyqoFQEthmudMni7L69V8TVsnMeLCJ1RB-Q1kpDMO8zOSeSDLn0lH3yk3JKPu9iss5Qc0X2zIhT1QP99GWVvidn2zAGzjnHEgSCt3wg7vS8lB7NucocWio4PSgiIyDj4VP4LQ_XEMMXbHADBR5WnUwX8"/>
+<div class="absolute bottom-0 left-0 p-6 z-20 w-full">
+<h2 class="font-headline-sm text-headline-sm text-on-primary mb-1">Sarah Jenkins, 31</h2>
+<p class="font-body-sm text-body-sm text-on-primary/80 flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-[16px]">location_on</span> Austin, TX
+                            </p>
+<div class="flex gap-2 flex-wrap">
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">Designer</span>
+<span class="px-3 py-1 bg-surface-container-highest/30 backdrop-blur-md rounded-full font-label-sm text-label-sm text-on-primary border border-on-primary/20">ISFP</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Empty State (Hidden by default, shown here for demonstration if grid was empty) -->
+<!-- 
+            <div class="flex flex-col items-center justify-center py-24 text-center">
+                <div class="w-24 h-24 bg-surface-container-high rounded-full flex items-center justify-center mb-6">
+                    <span class="material-symbols-outlined text-[48px] text-surface-tint" style="font-variation-settings: 'FILL' 0;">favorite_border</span>
+                </div>
+                <h2 class="font-headline-md text-headline-md text-on-background mb-4">No Favorites Yet</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto mb-8">When you find profiles that catch your eye, tap the heart icon to save them here for later.</p>
+                <button class="bg-primary text-on-primary px-8 py-3 rounded-full font-label-lg text-label-lg hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20">
+                    Explore Members
+                </button>
+            </div>
+            -->
+</div>
+</main>
+</body></html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Biodata Extraction - Step 3: Review</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#c1c8c2",
+                        "on-secondary-container": "#763b00",
+                        "surface-container-highest": "#eae1d9",
+                        "surface-variant": "#eae1d9",
+                        "surface-container": "#f6ece5",
+                        "secondary-container": "#fda866",
+                        "on-secondary-fixed": "#2f1400",
+                        "surface-tint": "#466555",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#703800",
+                        "background": "#fff8f4",
+                        "surface-container-high": "#f0e6df",
+                        "primary-fixed-dim": "#adcebb",
+                        "secondary-fixed-dim": "#ffb781",
+                        "on-primary-fixed-variant": "#2f4d3e",
+                        "surface-bright": "#fff8f4",
+                        "secondary": "#8e4e12",
+                        "surface-container-low": "#fcf2ea",
+                        "on-surface-variant": "#424844",
+                        "on-background": "#1f1b16",
+                        "tertiary": "#591d00",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#2f4d3e",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdbcd",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#360f00",
+                        "inverse-on-surface": "#f9efe7",
+                        "outline": "#727973",
+                        "primary": "#183628",
+                        "tertiary-container": "#763312",
+                        "surface": "#fff8f4",
+                        "on-primary-fixed": "#022114",
+                        "on-primary-container": "#9cbdaa",
+                        "on-surface": "#1f1b16",
+                        "surface-dim": "#e2d8d1",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#fd9d74",
+                        "tertiary-fixed-dim": "#ffb597",
+                        "secondary-fixed": "#ffdcc4",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#34302b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#763312",
+                        "inverse-primary": "#adcebb",
+                        "primary-fixed": "#c8ebd6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "display": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "headline-sm": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["10px", { "lineHeight": "1", "fontWeight": "500" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 248, 244, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(229, 224, 214, 0.5);
+            box-shadow: 0 8px 32px rgba(21, 32, 27, 0.08);
+        }
+        .ai-glow {
+            box-shadow: 0 0 15px rgba(201, 125, 63, 0.3);
+            border-color: #c97d3f;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex selection:bg-secondary selection:text-on-secondary">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col bg-primary text-on-primary h-screen w-64 fixed left-0 shadow-lg py-margin-desktop space-y-4 z-40 transition-transform duration-200">
+<div class="px-6 mb-8 flex items-center space-x-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-primary">Member Portal</h2>
+<p class="font-body-sm text-body-sm text-on-primary/70">Premium Tier</p>
+</div>
+</div>
+<div class="flex-1 flex flex-col space-y-2">
+<a class="text-on-primary/70 hover:text-on-primary hover:bg-primary-fixed-dim/10 mx-2 px-4 py-3 rounded-full transition-colors flex items-center space-x-3 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="dashboard">dashboard</span>
+<span class="font-body-md text-body-md">Dashboard</span>
+</a>
+<a class="text-on-primary/70 hover:text-on-primary hover:bg-primary-fixed-dim/10 mx-2 px-4 py-3 rounded-full transition-colors flex items-center space-x-3 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="person_search">person_search</span>
+<span class="font-body-md text-body-md">Member Search</span>
+</a>
+<a class="bg-secondary text-on-secondary mx-2 px-4 py-3 rounded-full transition-colors flex items-center space-x-3 group translate-x-1 shadow-md" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-body-md text-body-md font-medium">Biodata AI</span>
+</a>
+<a class="text-on-primary/70 hover:text-on-primary hover:bg-primary-fixed-dim/10 mx-2 px-4 py-3 rounded-full transition-colors flex items-center space-x-3 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="favorite">favorite</span>
+<span class="font-body-md text-body-md">Interests</span>
+</a>
+<a class="text-on-primary/70 hover:text-on-primary hover:bg-primary-fixed-dim/10 mx-2 px-4 py-3 rounded-full transition-colors flex items-center space-x-3 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="settings">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+</div>
+<div class="mt-auto px-6 space-y-4">
+<button class="w-full py-2 bg-secondary/20 text-secondary-fixed rounded-full font-label-lg text-label-lg hover:bg-secondary/30 transition-colors border border-secondary/30">
+                Upgrade Plan
+            </button>
+<div class="flex flex-col space-y-2 border-t border-on-primary/10 pt-4">
+<a class="text-on-primary/70 hover:text-on-primary flex items-center space-x-3 px-2 py-2 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="help_outline">help_outline</span>
+<span class="font-body-sm text-body-sm">Support</span>
+</a>
+<a class="text-on-primary/70 hover:text-on-primary flex items-center space-x-3 px-2 py-2 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-sm" data-icon="logout">logout</span>
+<span class="font-body-sm text-body-sm">Logout</span>
+</a>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 p-margin-mobile md:p-margin-desktop max-w-container-max mx-auto w-full relative min-h-screen pb-32">
+<!-- Header -->
+<header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<div class="flex items-center space-x-2 text-primary/60 mb-2 font-label-md text-label-md">
+<span>Biodata AI</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span>Step 3 of 3</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Review Extracted Data</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-2xl">
+                    Our AI has analyzed your uploaded document. Please review the extracted information below, make any necessary corrections, and submit for final approval.
+                </p>
+</div>
+<div class="flex items-center space-x-3 bg-surface-container-high px-4 py-2 rounded-full border border-outline-variant/30">
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle">check_circle</span>
+<span class="font-label-md text-label-md text-on-surface">Extraction Complete</span>
+</div>
+</header>
+<!-- Tabs & Form Area -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_8px_40px_rgba(21,32,27,0.06)] border border-surface-variant overflow-hidden">
+<!-- Tabs Header -->
+<div class="flex overflow-x-auto border-b border-surface-variant hide-scrollbar bg-surface-container-low/50">
+<button class="px-6 py-4 font-label-lg text-label-lg text-secondary border-b-2 border-secondary whitespace-nowrap flex items-center space-x-2 bg-surface-container-lowest">
+<span class="material-symbols-outlined text-[20px]" data-icon="person">person</span>
+<span>Personal</span>
+</button>
+<button class="px-6 py-4 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap flex items-center space-x-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="school">school</span>
+<span>Education</span>
+</button>
+<button class="px-6 py-4 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap flex items-center space-x-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="family_restroom">family_restroom</span>
+<span>Family</span>
+</button>
+<button class="px-6 py-4 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap flex items-center space-x-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="self_improvement">self_improvement</span>
+<span>Lifestyle</span>
+</button>
+<button class="px-6 py-4 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap flex items-center space-x-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="tune">tune</span>
+<span>Preferences</span>
+</button>
+</div>
+<!-- Form Content (Personal Tab Active) -->
+<div class="p-6 md:p-10 space-y-10">
+<!-- Section 1 -->
+<div class="space-y-6">
+<div class="flex items-center space-x-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-primary" data-icon="badge">badge</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Basic Details</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Full Name <span class="text-error">*</span></label>
+<div class="relative group">
+<input class="w-full bg-surface-container-high border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md ai-glow" type="text" value="Aarav Sharma"/>
+<span class="absolute right-3 top-3 material-symbols-outlined text-secondary/60 group-hover:text-secondary text-[20px]" data-icon="auto_awesome" title="Extracted by AI">auto_awesome</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Date of Birth</label>
+<input class="w-full bg-surface-container border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md" type="date" value="1992-08-15"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Gender</label>
+<select class="w-full bg-surface-container border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md">
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Marital Status</label>
+<select class="w-full bg-surface-container border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md">
+<option>Never Married</option>
+<option>Divorced</option>
+<option>Widowed</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Section 2 -->
+<div class="space-y-6">
+<div class="flex items-center space-x-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Location &amp; Contact</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Current City</label>
+<div class="relative group">
+<input class="w-full bg-surface-container-high border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md ai-glow" type="text" value="San Francisco, CA"/>
+<span class="absolute right-3 top-3 material-symbols-outlined text-secondary/60 text-[20px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Phone Number</label>
+<input class="w-full bg-surface-container border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md" type="tel" value="+1 (555) 123-4567"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface-container border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md" type="email" value="aarav.s@example.com"/>
+</div>
+</div>
+</div>
+<!-- Section 3 (Bio/Summary) -->
+<div class="space-y-6">
+<div class="flex items-center space-x-2 border-b border-surface-variant pb-2">
+<span class="material-symbols-outlined text-primary" data-icon="history_edu">history_edu</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">About Me</h3>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant flex justify-between">
+<span>Bio Summary</span>
+<span class="text-secondary flex items-center space-x-1 text-[10px]">
+<span class="material-symbols-outlined text-[14px]" data-icon="auto_awesome">auto_awesome</span>
+<span>AI Generated from PDF</span>
+</span>
+</label>
+<textarea class="w-full bg-surface-container-high border-outline-variant/50 text-on-surface rounded-lg px-4 py-3 focus:ring-2 focus:ring-secondary focus:border-secondary transition-all font-body-md ai-glow" rows="4">Software Engineer based in SF with a passion for sustainable technology. Enjoys hiking, classical music, and exploring different culinary cultures. Looking for a partner who values family, intellectual conversations, and a balanced lifestyle.</textarea>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Footer Action Bar -->
+<div class="fixed bottom-0 left-0 md:left-64 right-0 bg-surface/90 backdrop-blur-md border-t border-outline-variant/20 p-4 md:p-6 shadow-[0_-10px_30px_rgba(21,32,27,0.05)] z-30 flex justify-between items-center">
+<button class="font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors flex items-center space-x-2 px-4 py-2">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+<span class="hidden md:inline">Back to Upload</span>
+</button>
+<div class="flex items-center space-x-4">
+<button class="font-label-lg text-label-lg text-secondary border border-secondary hover:bg-secondary/5 px-6 py-3 rounded-full transition-colors hidden sm:block">
+                    Save Draft
+                </button>
+<button class="font-label-lg text-label-lg bg-primary text-on-primary hover:bg-primary/90 px-8 py-3 rounded-full shadow-lg transition-all hover:shadow-xl flex items-center space-x-2">
+<span>Submit for Approval</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="check">check</span>
+</button>
+</div>
+</div>
+</main>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

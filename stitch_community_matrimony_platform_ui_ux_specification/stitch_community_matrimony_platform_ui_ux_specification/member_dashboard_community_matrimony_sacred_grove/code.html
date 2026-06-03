@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Member Dashboard - Eternal Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "primary-fixed": "#c8ebd6",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "on-tertiary-fixed-variant": "#763312",
+                "inverse-primary": "#adcebb",
+                "inverse-surface": "#34302b",
+                "tertiary-fixed-dim": "#ffb597",
+                "secondary-fixed": "#ffdcc4",
+                "on-error": "#ffffff",
+                "surface-dim": "#e2d8d1",
+                "on-error-container": "#93000a",
+                "on-tertiary-container": "#fd9d74",
+                "tertiary-container": "#763312",
+                "on-primary-fixed": "#022114",
+                "surface": "#fff8f4",
+                "on-primary-container": "#9cbdaa",
+                "on-surface": "#1f1b16",
+                "on-tertiary-fixed": "#360f00",
+                "inverse-on-surface": "#f9efe7",
+                "outline": "#727973",
+                "primary": "#183628",
+                "error": "#ba1a1a",
+                "tertiary-fixed": "#ffdbcd",
+                "error-container": "#ffdad6",
+                "tertiary": "#591d00",
+                "on-secondary": "#ffffff",
+                "primary-container": "#2f4d3e",
+                "on-background": "#1f1b16",
+                "surface-container-low": "#fcf2ea",
+                "on-surface-variant": "#424844",
+                "surface-bright": "#fff8f4",
+                "secondary": "#8e4e12",
+                "surface-container-high": "#f0e6df",
+                "primary-fixed-dim": "#adcebb",
+                "on-primary-fixed-variant": "#2f4d3e",
+                "secondary-fixed-dim": "#ffb781",
+                "secondary-container": "#fda866",
+                "surface-container": "#f6ece5",
+                "surface-variant": "#eae1d9",
+                "on-secondary-fixed": "#2f1400",
+                "on-primary": "#ffffff",
+                "surface-tint": "#466555",
+                "on-secondary-fixed-variant": "#703800",
+                "background": "#fff8f4",
+                "on-secondary-container": "#763b00",
+                "outline-variant": "#c1c8c2",
+                "surface-container-highest": "#eae1d9",
+                "banyan-900": "#1f1b16",
+                "silk-50": "#fff8f4",
+                "silk-100": "#fcf2ea",
+                "silk-200": "#f6ece5",
+                "silk-300": "#e2d8d1",
+                "copper-400": "#fda866"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "margin-mobile": "16px",
+                "container-max": "1280px",
+                "unit": "8px",
+                "gutter": "24px",
+                "margin-desktop": "64px",
+                "sidebar_width": "280px",
+                "xl": "48px",
+                "sm": "16px",
+                "md": "24px",
+                "xs": "8px",
+                "lg": "32px",
+                "navbar_height": "72px",
+                "base": "4px"
+        },
+        "fontFamily": {
+                "label-md": [
+                        "Inter"
+                ],
+                "display": [
+                        "Playfair Display"
+                ],
+                "headline-sm": [
+                        "Playfair Display"
+                ],
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Playfair Display"
+                ],
+                "headline-lg": [
+                        "Playfair Display"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-lg-mobile": [
+                        "Playfair Display"
+                ],
+                "label-lg": [
+                        "Inter"
+                ],
+                "body-sm": [
+                        "Inter"
+                ],
+                "display-lg-mobile": ["Playfair Display"],
+                "title-lg": ["Inter"],
+                "display-lg": ["Playfair Display"]
+        },
+        "fontSize": {
+                "label-md": [
+                        "12px",
+                        {
+                                "lineHeight": "1",
+                                "fontWeight": "500"
+                        }
+                ],
+                "display": [
+                        "64px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-sm": [
+                        "24px",
+                        {
+                                "lineHeight": "1.4",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-sm": [
+                        "10px",
+                        {
+                                "lineHeight": "1",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-lg": [
+                        "14px",
+                        {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-lg-mobile": ["36px", { "lineHeight": "44px", "fontWeight": "700" }],
+                "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .playfair { font-family: 'Playfair Display', serif; }
+        .soft-glow { box-shadow: 0 1px 3px 0 rgba(28, 25, 23, 0.05); }
+        .soft-glow-hover:hover { box-shadow: 0 4px 6px -1px rgba(28, 25, 23, 0.1); }
+        .shadow-soft { box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.05); }
+    </style>
+</head>
+<body class="bg-silk-50 text-on-background min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-outline-variant shadow-sm w-full top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto h-[72px]">
+<div class="flex items-center gap-8">
+<a class="font-headline-md text-headline-md font-bold text-secondary-container tracking-tight" href="#">Eternal Elegance</a>
+<nav class="hidden md:flex gap-6">
+<a class="font-label-lg text-label-lg text-surface-container-lowest hover:text-secondary-container transition-colors duration-200 py-2" href="#">Home</a>
+<a class="font-label-lg text-label-lg text-surface-container-lowest hover:text-secondary-container transition-colors duration-200 py-2" href="#">Browse</a>
+<a class="font-label-lg text-label-lg text-surface-container-lowest hover:text-secondary-container transition-colors duration-200 py-2" href="#">Membership</a>
+<a class="font-label-lg text-label-lg text-surface-container-lowest hover:text-secondary-container transition-colors duration-200 py-2" href="#">Stories</a>
+<a class="font-label-lg text-label-lg text-surface-container-lowest hover:text-secondary-container transition-colors duration-200 py-2" href="#">About</a>
+<a class="font-label-lg text-label-lg text-surface-container-lowest hover:text-secondary-container transition-colors duration-200 py-2" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-secondary font-label-lg text-label-lg px-4 py-2 rounded">Become a Member</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant">
+<img alt="Member Profile Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo5l33JCCov3oSg_d47W3LnXxTxwrkeAp0pIj-z3cIAUPrvAv6Rd1AavhfM_tMcSbux4AWmfTW0W2NNVPkcURcEYxnkPxQ1lNMWQrUP-Mejy_kgWBF43EbYnGFEvl7Ws8M-if0T8LCLxRRQ5j98yxRD2FT2f1ZjEREozkrqDOkYtH3GcpdKhoTxHuI0y3WnbmboPGVfbXVEBLeMZss1ezrUsIHEcSijMU0NH1_dgQsKX41mvMNpd7Ui8fB3nJWQCVpMAU73-RBFUI"/>
+</div>
+</div>
+</div>
+</header>
+<div class="flex flex-1 max-w-[1280px] w-full mx-auto">
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col w-[280px] bg-banyan-900 border-r border-outline-variant py-8 shrink-0 h-[calc(100vh-72px)] sticky top-[72px] shadow-xl">
+<div class="px-md mb-8">
+<h2 class="font-headline-sm text-headline-sm text-secondary-container playfair">Member Portal</h2>
+<p class="font-label-md text-label-md text-secondary">Premium Matrimony</p>
+</div>
+<nav class="flex flex-col gap-2 px-sm">
+<!-- Active Dashboard -->
+<a class="flex items-center gap-3 bg-secondary text-on-secondary rounded-lg mx-2 my-1 px-4 py-3 group hover:bg-primary-container hover:opacity-100 transition-all" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform text-copper-400">dashboard</span>
+<span class="font-label-md text-label-md text-copper-400">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-silk-300 opacity-70 mx-2 my-1 px-4 py-3 hover:bg-primary-container hover:opacity-100 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">upload_file</span>
+<span class="font-label-md text-label-md">Upload Biodata</span>
+</a>
+<a class="flex items-center gap-3 text-silk-300 opacity-70 mx-2 my-1 px-4 py-3 hover:bg-primary-container hover:opacity-100 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">person</span>
+<span class="font-label-md text-label-md">My Profile</span>
+</a>
+<a class="flex items-center gap-3 text-silk-300 opacity-70 mx-2 my-1 px-4 py-3 hover:bg-primary-container hover:opacity-100 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">favorite</span>
+<span class="font-label-md text-label-md">Favorites</span>
+</a>
+<a class="flex items-center gap-3 text-silk-300 opacity-70 mx-2 my-1 px-4 py-3 hover:bg-primary-container hover:opacity-100 transition-all rounded-lg group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">mail</span>
+<span class="font-label-md text-label-md">Messages</span>
+</a>
+</nav>
+<div class="mt-auto px-md">
+<button class="w-full py-3 px-4 bg-secondary-container text-on-secondary-container font-label-md text-label-md rounded-lg flex items-center justify-center gap-2 hover:bg-secondary-fixed transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    Upgrade to Premium
+                </button>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-md md:p-lg lg:p-xl overflow-y-auto">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface playfair mb-2">Welcome back, Sarah</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Here is an overview of your profile activity.</p>
+</div>
+</div>
+<!-- Bento Grid Stats -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mb-lg">
+<div class="bg-silk-100 border border-outline-variant rounded-xl p-md shadow-soft flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="bg-[#fef08a] text-[#854d0e] px-2 py-1 rounded-full font-label-sm text-label-sm">Active</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Membership</p>
+<p class="font-headline-md text-headline-md text-on-surface playfair">Standard</p>
+</div>
+</div>
+<div class="bg-silk-100 border border-outline-variant rounded-xl p-md shadow-soft flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary">person_check</span>
+<span class="bg-[#dcfce7] text-[#166534] px-2 py-1 rounded-full font-label-sm text-label-sm">Approved</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Profile Status</p>
+<p class="font-headline-md text-headline-md text-on-surface playfair">Complete</p>
+</div>
+</div>
+<div class="bg-silk-100 border border-outline-variant rounded-xl p-md shadow-soft flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-surface-variant">visibility</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Total Views</p>
+<p class="font-display-lg text-display-lg text-on-surface playfair">150</p>
+</div>
+</div>
+<div class="bg-silk-100 border border-outline-variant rounded-xl p-md shadow-soft flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Favorites</p>
+<p class="font-display-lg text-display-lg text-on-surface playfair">12</p>
+</div>
+</div>
+</div>
+<!-- Quick Actions & Recent Activity -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<!-- Recent Activity Table -->
+<div class="lg:col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl soft-glow overflow-hidden flex flex-col">
+<div class="px-md py-4 border-b border-outline-variant bg-surface">
+<h3 class="font-title-lg text-title-lg text-on-surface playfair">Recent Activity</h3>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant bg-surface-container-lowest">
+<th class="px-md py-3 font-label-md text-label-md text-on-surface-variant font-medium">Member</th>
+<th class="px-md py-3 font-label-md text-label-md text-on-surface-variant font-medium">Action</th>
+<th class="px-md py-3 font-label-md text-label-md text-on-surface-variant font-medium">Date</th>
+<th class="px-md py-3 font-label-md text-label-md text-on-surface-variant font-medium text-right">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="hover:bg-silk-200 transition-colors">
+<td class="px-md py-4">
+<div class="flex items-center gap-3">
+<img alt="Male Profile Avatar" class="w-10 h-10 rounded-full object-cover border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd0plE4a15xdBij1rObvYvHmDN5remzOeEePALRsV8T7XsZ1t791j2RZ8hBpXqi70BVPHwYFu60RO0e7bKsMS3pNIVlAiWGM7G9dKGPOTldBjaVRjZKzhyLa_dQPKvioLzEnwuTwAmUYolwrjAEYPtYxz1BT-eSg50erdPlAQoLPMYS-1KPtpmLnQk1UGm3-BRa_Gm2yc05fxx5SO-sTMIHX1DTzjWHwpBqwsftJ60eeZTEPbaTF1zdCtLb8GDRvWmhD6rmgoDXb8"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-medium">Raj Patel</p>
+<p class="font-body-md text-sm text-on-surface-variant">28 yrs, 5'10"</p>
+</div>
+</div>
+</td>
+<td class="px-md py-4 font-body-md text-body-md text-on-surface">Viewed Profile</td>
+<td class="px-md py-4 font-body-md text-body-md text-on-surface-variant">Today, 10:30 AM</td>
+<td class="px-md py-4 text-right">
+<button class="text-primary font-label-md text-label-md hover:underline">View</button>
+</td>
+</tr>
+<tr class="hover:bg-silk-200 transition-colors">
+<td class="px-md py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant border border-outline-variant">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-medium">Amit Kumar</p>
+<p class="font-body-md text-sm text-on-surface-variant">31 yrs, 6'0"</p>
+</div>
+</div>
+</td>
+<td class="px-md py-4 font-body-md text-body-md text-on-surface">Contact Request</td>
+<td class="px-md py-4 font-body-md text-body-md text-on-surface-variant">Yesterday</td>
+<td class="px-md py-4 text-right">
+<span class="bg-surface-container-high text-on-surface-variant px-2 py-1 rounded font-label-sm text-label-sm">Pending</span>
+</td>
+</tr>
+<tr class="hover:bg-silk-200 transition-colors">
+<td class="px-md py-4">
+<div class="flex items-center gap-3">
+<img alt="Male Profile Avatar" class="w-10 h-10 rounded-full object-cover border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX3xWKx_1m_mHyYNji3II-j3XDEsEYNqdRmMDfl9zw7FzQBs91QlDGO61M-kP14AJLRiLiuUFlNuQvh-q4VgBfD7zvnGaF8qUJwwW_crrExhY0finNkr0VTJq2Oc9jogeRtQbeDFijxlMCk0nO3XRhyM59Crq4mmBrlAmnt5jD30zcVvFrXI9HUweB8fcuyXfgEzll36H-qmSI2q5jgAPZO1YNuqN0VVG_xY6_nSj16kkhbRApKltvcpK2q_lzoEFtrGYUmNxl5_s"/>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-medium">Vikram Singh</p>
+<p class="font-body-md text-sm text-on-surface-variant">29 yrs, 5'11"</p>
+</div>
+</div>
+</td>
+<td class="px-md py-4 font-body-md text-body-md text-on-surface">Favorited You</td>
+<td class="px-md py-4 font-body-md text-body-md text-on-surface-variant">Oct 24, 2023</td>
+<td class="px-md py-4 text-right">
+<button class="text-primary font-label-md text-label-md hover:underline">View</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Action Cards Column -->
+<div class="flex flex-col gap-4">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md soft-glow soft-glow-hover transition-shadow cursor-pointer relative overflow-hidden group">
+<div class="absolute right-0 top-0 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-9xl">edit_document</span>
+</div>
+<h4 class="font-title-lg text-title-lg text-on-surface playfair mb-2 relative z-10">Complete Profile</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 relative z-10">Add more details to increase your visibility.</p>
+<div class="w-full bg-surface-container h-2 rounded-full mb-2 relative z-10">
+<div class="bg-primary h-2 rounded-full w-[80%]"></div>
+</div>
+<p class="font-label-sm text-label-sm text-right text-on-surface-variant relative z-10">80% Complete</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md soft-glow soft-glow-hover transition-shadow cursor-pointer flex items-center justify-between group">
+<div>
+<h4 class="font-title-lg text-title-lg text-on-surface playfair mb-1">Upload Biodata</h4>
+<p class="font-body-md text-sm text-on-surface-variant">PDF or Image format</p>
+</div>
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center text-primary group-hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined">upload_file</span>
+</div>
+</div>
+<div class="bg-primary-fixed border border-primary-fixed-dim rounded-xl p-md soft-glow soft-glow-hover transition-shadow cursor-pointer flex flex-col justify-center items-center text-center group">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-full flex items-center justify-center text-primary mb-4 shadow-sm group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">search</span>
+</div>
+<h4 class="font-title-lg text-title-lg text-on-primary-fixed playfair mb-2">Browse New Matches</h4>
+<p class="font-body-md text-body-md text-on-primary-fixed opacity-80">Discover profiles tailored to your preferences.</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer (Simplified for Dashboard context) -->
+<footer class="bg-primary border-t border-outline-variant mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="md:col-span-2">
+<a class="font-headline-sm text-headline-sm text-secondary-container" href="#">Eternal Elegance</a>
+<p class="font-body-sm text-body-sm text-surface-container-low mt-4">© 2024 AncestryBond Premium Matrimonial. All rights reserved.</p>
+</div>
+<div class="flex gap-6 md:col-span-2 justify-end">
+<a class="font-body-sm text-body-sm text-surface-container-low hover:text-secondary-fixed-dim underline transition-all" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-surface-container-low hover:text-secondary-fixed-dim underline transition-all" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-surface-container-low hover:text-secondary-fixed-dim underline transition-all" href="#">FAQ</a>
+<a class="font-body-sm text-body-sm text-surface-container-low hover:text-secondary-fixed-dim underline transition-all" href="#">Community Guidelines</a>
+</div>
+</div>
+</footer>
+</body></html>

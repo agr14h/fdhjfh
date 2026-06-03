@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Forgot Password - Eternal Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#2f4d3e",
+                        "secondary": "#c97d3f",
+                        "tertiary": "#c06c47",
+                        "background": "#faf8f3",
+                        "surface": "#f5f0e6",
+                        "surface-container-lowest": "#f5f0e6",
+                        "surface-container": "#e2d8d1",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#261817",
+                        "on-surface": "#261817",
+                        "on-surface-variant": "#59413e",
+                        "outline": "#8d706d",
+                        "outline-variant": "#e1bfbb",
+                        "primary-container": "#243e31",
+                        "on-primary-container": "#ffffff",
+                        "secondary-container": "#b06a32",
+                        "on-secondary-container": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sidebar_width": "280px",
+                        "md": "24px",
+                        "lg": "32px",
+                        "base": "4px",
+                        "xs": "8px",
+                        "navbar_height": "72px",
+                        "xl": "48px",
+                        "sm": "16px",
+                        "container_max_width": "1280px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background min-h-screen flex flex-col justify-center py-12 sm:px-6 lg:px-8 selection:bg-primary-container selection:text-on-primary-container">
+<!-- Transactional Flow: Navigations suppressed -->
+<div class="sm:mx-auto sm:w-full sm:max-w-md text-center mb-8">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary tracking-tight">Eternal Elegance</h1>
+</div>
+<div class="sm:mx-auto sm:w-full sm:max-w-md">
+<div class="bg-surface-container-lowest py-10 px-6 shadow-[0_1px_3px_0_rgba(28,25,23,0.05)] border border-outline-variant rounded-xl sm:px-12 relative overflow-hidden">
+<!-- Subtle decorative top accent -->
+<div class="absolute top-0 left-0 w-full h-1 bg-primary"></div>
+<div class="mb-8 text-center">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-3">Forgot Password</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Enter your email address and we'll send you a link to securely reset your password.</p>
+</div>
+<form action="#" class="space-y-6" method="POST">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="email">Email address</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline-variant">mail</span>
+</div>
+<input autocomplete="email" class="appearance-none block w-full pl-11 pr-4 py-3 border border-outline-variant rounded-lg bg-surface placeholder:text-on-surface-variant text-on-surface focus:outline-none focus:ring-1 focus:ring-secondary focus:border-secondary font-body-md text-body-md transition-all duration-200" id="email" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+</div>
+<div class="pt-2">
+<button class="w-full flex justify-center items-center py-3 px-4 border border-transparent rounded-lg shadow-[0_1px_3px_0_rgba(28,25,23,0.05)] font-label-md text-label-md text-on-secondary bg-secondary hover:bg-secondary-container hover:text-on-secondary-container hover:shadow-[0_4px_6px_-1px_rgba(28,25,23,0.1)] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary focus:ring-offset-surface-container-lowest transition-all duration-200 group" type="submit">
+<span>Send Reset Link</span>
+<span class="material-symbols-outlined ml-2 text-[18px] group-hover:translate-x-1 transition-transform duration-200">arrow_forward</span>
+</button>
+</div>
+</form>
+<div class="mt-8 text-center">
+<a class="inline-flex items-center font-label-md text-label-md text-primary hover:text-primary-container hover:underline transition-colors group" href="#">
+<span class="material-symbols-outlined align-middle text-[18px] mr-1 group-hover:-translate-x-1 transition-transform duration-200">arrow_back</span>
+                    Back to login
+                </a>
+</div>
+</div>
+<!-- Trust Indicators below card -->
+<div class="mt-8 flex justify-center space-x-6 opacity-70">
+<div class="flex items-center text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] mr-1">lock</span>
+                Secure
+            </div>
+<div class="flex items-center text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] mr-1">support_agent</span>
+                24/7 Support
+            </div>
+</div>
+</div>
+</body></html>
